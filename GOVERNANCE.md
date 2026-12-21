@@ -32,9 +32,10 @@ A fork may build anything. A fork must not call a changed format "Sign Names", a
 ## How the page and the repository stay in step
 
 - The page at https://avatarwhosigns.com/build/sign-names/ is canonical.
-- `node tools/html-to-spec.mjs <path-to-page.html>` regenerates `spec/SPEC.md` from the page.
+- `spec/source/sign-names.html` is the page's source, copied byte for byte.
+- `node tools/html-to-spec.mjs spec/source/sign-names.html` regenerates `spec/SPEC.md` from it.
 - A change to the standard lands on the page first.
-- Then `spec/SPEC.md` is regenerated in the same pull request that tags the version.
+- Then the page source is copied in and `spec/SPEC.md` is regenerated, in the same pull request that tags the version. CI fails if `spec/SPEC.md` is not what the tool makes, or drops a word of the page.
 - `schema/` and `examples/` are copied byte for byte from the published files.
 
 Nobody edits `spec/SPEC.md`, `schema/` or `examples/` by hand.
