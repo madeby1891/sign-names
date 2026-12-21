@@ -8,6 +8,8 @@ Any app that signs or reads sign language can use it, only with their yes, and o
 This repository holds the standard as Markdown, its schemas and examples, reference code with no dependencies, a command-line tool, and My Sign Names, a web profile that keeps everything on the owner's device.
 It is free to use and build on, with no fee and no key.
 
+**Try the web profile:** https://madeby1891.github.io/sign-names/ (My Sign Names: everything stays on your device.)
+
 ## The ten rules, in brief
 
 1. **Spell by default.** A name with no record is fingerspelled. An app never makes up a sign.
