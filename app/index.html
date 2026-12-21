@@ -1,0 +1,38 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Sign Names</title>
+  <meta name="description" content="Keep your sign names in one small file you control. A free, open source web profile for Sign Names, an open standard by Anthony Mowl.">
+  <meta name="color-scheme" content="light">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="dist/app/src/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the content</a>
+  <header class="site">
+    <div class="wrap">
+      <p class="brand"><a href="./">My Sign Names</a></p>
+      <nav aria-label="Sections" data-needs-profile hidden>
+        <a href="#names">My names</a>
+        <a href="#files">Save and open</a>
+        <a href="#try">How an app would sign this</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <noscript><p>My Sign Names needs JavaScript. It runs only on this device.</p></noscript>
+    <div id="app"></div>
+    <p id="status" class="visually-hidden" role="status" aria-live="polite"></p>
+  </main>
+  <dialog id="editor" aria-labelledby="editor-title"></dialog>
+  <footer class="site">
+    <div class="wrap">
+      <p>Follows <a href="https://avatarwhosigns.com/build/sign-names/">Sign Names: an open standard, by Anthony Mowl</a>, draft 0.4. Free and open source.</p>
+      <p>Records stay on this device unless you save a file. This app does not train on them, keeps no copy anywhere else, and sends nothing. To delete them, use "Delete everything in this browser". Questions: <a href="mailto:contact@avatarwhosigns.com">contact@avatarwhosigns.com</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>
