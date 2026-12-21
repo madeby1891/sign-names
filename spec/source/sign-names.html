@@ -1,0 +1,744 @@
+<!--title: Sign names: an open standard for ASL apps | Avatar Who Signs-->
+<!--description: A draft open standard for sign names. A person keeps their own sign names in a profile they control, and any signing app can read it with their permission.-->
+<section class="hero"><div class="wrap doc">
+  <p class="crumbs"><a href="../">Build with it</a> / Sign names</p>
+  <h1>Sign names: an open standard</h1>
+  <p class="lead">A sign name belongs to one person, and the people who know it are the people who know them. No amount of training data can teach every app everyone's sign name. So the owner keeps their own sign names in a small profile, and any app that signs or reads sign language can use it, with their permission. People who choose to can also put their sign names on a public record, so that they are known and kept.</p>
+  <p><b>Written and published by <a href="https://www.linkedin.com/in/anthonymowl/">Anthony Mowl</a>.</b> Draft 0.4, December 2026. Free for anyone to use and build on, with no fee and no key.</p>
+  <p>&copy; 2026 Anthony Mowl. <a href="#credit">How to credit this standard</a>.</p>
+  <!--story-link-->
+</div></section>
+
+<section><div class="wrap doc">
+  <h2 style="margin-top:0" id="why">Why</h2>
+  <p>In American Sign Language, ordinary words are signed and names are mostly spelled: people, places, stores, apps. ASL fingerspells more than most sign languages, and it keeps spelling many brand names that other sign languages have signs for.<sup><a href="#ref-1">1</a></sup> Some spellings wear down over the years until they are signs of their own.<sup><a href="#ref-2">2</a></sup> So the working rule is simple. A name is spelled unless a sign for it exists.</p>
+  <p>A person's sign name is one of those signs, and it is not picked from a list. It is given. Children with Deaf parents often get one very early. Deaf children with hearing parents usually get theirs at school, from classmates and friends, not from their parents.<sup><a href="#ref-3">3</a>, <a href="#ref-4">4</a>, <a href="#ref-5">5</a></sup> In ASL many sign names are built on the first letter of the written name. In most other sign languages that have been studied, most sign names describe how a person looks or acts.<sup><a href="#ref-3">3</a>, <a href="#ref-6">6</a>, <a href="#ref-7">7</a></sup> A person can have more than one sign name in a lifetime, and a sign name can change.<sup><a href="#ref-3">3</a></sup> The customs themselves change from one generation to the next.<sup><a href="#ref-3">3</a>, <a href="#ref-8">8</a></sup></p>
+  <p>Then there are the signs that never leave the house. A deaf child who grows up in a hearing family with no sign language around them makes signs of their own. Researchers call these homesigns. The child builds them without a community of signers to learn from, and the hearing family around them does not sign them the same way.<sup><a href="#ref-9">9</a>, <a href="#ref-10">10</a></sup> Hearing families make up signs for a deaf child too: a sign for grandma, for the dog, for the child. These signs are real, and a handful of people know them. A friend of mine was given a sign name by hearing relatives. When she found her place in the Deaf community she changed it, and the old one was put away.</p>
+  <p>A person can also have several sign names at the same time, the way a hearing person has a full name on paper, a short name at home and another at work. In New Zealand, most of the Deaf people in one study had had more than one, used at different times of life or with different groups of people.<sup><a href="#ref-18">18</a></sup> In Estonia a new job, a marriage or a move to another country's Deaf community can each bring a new sign name, and one person can have several at once.<sup><a href="#ref-19">19</a></sup> I have found no study that maps this for ASL circle by circle. What follows is what I know as a native signer: one sign name from the family, one from school that old friends still use, one at work, one from newer friends, one in another country's sign language. Which one gets used depends on who is signing, who they are signing to, and where.</p>
+  <p>Surnames work differently. In ASL a surname is spelled, almost never signed. A family name gets a sign only when it has become the name of an institution or a public name everyone knows, like Gallaudet or Disney. A surname can still become a nickname inside one circle, and then it belongs to that circle. My sign name is A-A. My surname is Mowl, and my close friends call me Mowl because it is more unique than Anthony. But I come from a Deaf family with many Mowls, and none of us introduces ourself as Mowl: it would be disrespectful to the others. My sister Amy is Mowl to her friends, my brother Jon is Mowl to his, and I am Mowl to mine. Our mutual friends know more than one Mowl, so to them none of us can be Mowl. They call us Amy, Anthony and Jon. The same written name can mean a different person in each circle, and where two of those people are known, the name is used for neither.</p>
+  <p>That means a sign name says something a written name does not. You can tell who is a family friend by who calls us Amy, Anthony and Jon, and who is one sibling's friend by who calls us Mowl. Which sign name someone uses for a person shows how they know that person. In the Deaf community that is relationship information, and to a company it is marketing information. In an era when data is powerful, a person's sign names have a value their written names do not. So this standard treats them that way: nobody learns from them who knows whom, unless the person opts in.</p>
+  <p>Places, stores and everyday words have the same problem at a larger size. ASL changes with region, age and community,<sup><a href="#ref-11">11</a></sup> and Black ASL is a variety of its own.<sup><a href="#ref-12">12</a></sup> A study of British Sign Language found that the school a signer went to predicts which signs they use, that people who live in a city can sign its name differently from people outside it, and that younger signers are losing regional signs.<sup><a href="#ref-13">13</a></sup> The World Federation of the Deaf and the World Association of Sign Language Interpreters say that sign language work should record every sign a community uses: &ldquo;It is not advisable to pick only one sign for one word.&rdquo;<sup><a href="#ref-14">14</a></sup></p>
+  <p>Deaf communities also give sign names to people outside them: teachers, presidents, athletes, people from history. Those names change with events too.<sup><a href="#ref-19">19</a></sup> Places, schools and even football clubs have sign names that nobody could guess from the written name.<sup><a href="#ref-20">20</a></sup> Most of this is passed on the way it always was, by older Deaf people telling the younger ones. Thomas Hopkins Gallaudet's sign name is still known: it is the sign for glasses.<sup><a href="#ref-21">21</a></sup> The sign names of two founders of Deaf education in Estonia were found only by talking with older Deaf people.<sup><a href="#ref-19">19</a></sup> When the people who remember are gone and nobody wrote it down, the name is gone. A public record, kept by Deaf people, with the source of every sign written beside it, keeps those names. It also lets any app know them without training on anyone.</p>
+  <p>Apps that sign or read sign language learn from recordings of many signers. That works for signs many people make the same way. It is the wrong tool for names. A model cannot learn a sign that five people use. It should not hold a sign name its owner has put away. It cannot know which of a person's names is for which people. And when it settles on the most common sign for a store or a town, the smaller communities are the ones left out.<sup><a href="#ref-15">15</a>, <a href="#ref-16">16</a></sup> There is also the question of whose data it is. Researchers, Deaf researchers among them, have said for years that sign language data should be gathered with consent, that Deaf people should lead the work and share in owning the data, and that taking videos off the web without asking has cost the community's trust.<sup><a href="#ref-15">15</a>, <a href="#ref-16">16</a>, <a href="#ref-17">17</a></sup> A sign name is about as personal as sign language data gets. So this standard starts from the owner. The owner writes their sign names down once, keeps the file, and decides who reads it. A public record holds personal information on purpose, so it has rules of its own: a person is listed only by their own yes, a record about a people is run by that people,<sup><a href="#ref-22">22</a></sup> and an elder's account is written down with their agreement and kept where it will last.<sup><a href="#ref-23">23</a></sup></p>
+
+  <h2 id="rules">Ten rules</h2>
+  <ol>
+    <li><b>Spell by default.</b> A name with no record is fingerspelled from its written form. Surnames too: a family name is spelled unless it has become a public name with its own sign. An app never makes up a sign for a name.</li>
+    <li><b>The owner's record wins.</b> If a person's own profile says how their name is signed, that is the sign, over any app's choice, any list and any vote. Nobody else can publish a sign name as yours.</li>
+    <li><b>Ask before reading.</b> An app reads a profile only after the owner says yes, and gets only the records shared with it. The owner can take the yes back. The app then stops using the records and deletes its copy.</li>
+    <li><b>Local first.</b> A profile lives on the owner's device. A copy goes anywhere else only if the owner puts it there. No registry is needed, and nobody is listed in one without their own yes.</li>
+    <li><b>No training.</b> A record is for signing and recognizing that name, for the people the owner chose. It is not training data and it is not passed on, unless the owner says so in that record.</li>
+    <li><b>Home signs and old names stay where the owner puts them.</b> A sign used only at home or in the family goes only to the people the owner picks. A retired sign name is never signed again.</li>
+    <li><b>Introductions spell first.</b> When an app signs a person's name to someone new, it spells the name, then shows the sign name if the owner shares it: MY NAME A-N-T-H-O-N-Y, A-A.</li>
+    <li><b>Regions are records too.</b> A community can publish the signs it uses for its own places, stores and words, each marked with its region. An app uses the lists the owner picks, and shows the other signs instead of naming one the winner.</li>
+    <li><b>Several names, each in its place.</b> A person can have more than one sign name: at home, at school, with old friends, at work, in another sign language. An app uses the one the owner set for that setting, and never carries a name from one circle into another. A nickname one circle uses stays with that circle: the owner does not introduce themself with it, an app never matches two people because they share it, and where more than one person could carry it, it is used for none of them.</li>
+    <li><b>A public record, by choice.</b> A person can list their sign names in a public register so they are known and kept. Listing is its own yes, and it can be taken back. Public figures and people who have died can be documented, with the source of every sign written down.</li>
+  </ol>
+
+  <h2 id="profile">A profile</h2>
+  <p>One JSON file. This is a real one, with the author's own sign name.</p>
+  <pre><code>{
+  "standard": "https://avatarwhosigns.com/build/sign-names/",
+  "version": "0.3",
+  "profile": "personal",
+  "owner": { "name": "Anthony Mowl" },
+  "language": "ase",
+  "writtenLanguage": "en",
+  "regions": ["US"],
+  "updated": "2026-12-21",
+  "training": false,
+  "terms": "https://avatarwhosigns.com/build/sign-names/#terms",
+  "names": [
+    {
+      "id": "anthony",
+      "name": "Anthony",
+      "kind": "person",
+      "self": true,
+      "form": "initialized",
+      "letters": "A",
+      "description": "The letter A, tapped twice on the chest.",
+      "preferred": true,
+      "share": "public"
+    },
+    {
+      "id": "macys",
+      "name": "Macy's",
+      "spelling": "MACYS",
+      "kind": "organization",
+      "form": "spelled",
+      "share": "public"
+    },
+    {
+      "id": "mars",
+      "name": "Mars",
+      "kind": "place",
+      "form": "other",
+      "origin": "self",
+      "description": "My own sign, given in Space Is Silent.",
+      "share": "private"
+    }
+  ]
+}</code></pre>
+  <p>The same file to download: <a href="example.json">example.json</a>. The JSON Schema: <a href="schema.json">schema.json</a>.</p>
+
+  <h3 id="family-example">A family sign and a retired sign name</h3>
+  <p>Mara Quill is a made-up person. Her Deaf club gave her the sign name she uses now. The one her grandmother gave her is retired: it stays in her own file as her history, and no app signs it or shows it. Her sign for her grandmother is a homesign and goes to family only. Her British Sign Language friends know her by a different sign.</p>
+  <pre><code>"names": [
+  { "id": "mara", "name": "Mara", "kind": "person", "self": true,
+    "form": "initialized", "letters": "M",
+    "description": "The letter M, brushed twice on the shoulder.",
+    "origin": "community", "givenBy": "Friends at my Deaf club",
+    "preferred": true, "share": "public" },
+
+  { "id": "mara-home", "name": "Mara", "kind": "person", "self": true,
+    "form": "other",
+    "description": "A flat hand patted twice on the top of the head.",
+    "origin": "family", "givenBy": "My grandmother",
+    "status": "retired", "retiredOn": "2019-06-01", "replacedBy": "mara",
+    "share": "private" },
+
+  { "id": "mara-bsl", "name": "Mara", "kind": "person", "self": true,
+    "language": "bfi", "form": "other",
+    "description": "Two fingers drawn down the cheek.",
+    "origin": "community", "circle": "Friends in Manchester",
+    "share": "community" },
+
+  { "id": "grandma", "name": "Grandma Inez", "aliases": ["Grandma"],
+    "kind": "person", "form": "other",
+    "description": "A pinch at the ear, for her earrings. I made it up when I was three.",
+    "origin": "homesign", "circle": "My family", "share": "family" }
+]</code></pre>
+  <p>The whole file: <a href="example-family.json">example-family.json</a>. A made-up regional list with two signs for one store: <a href="example-regional.json">example-regional.json</a>. Both files say version 0.2, and both are still good files under 0.3.</p>
+
+  <h3 id="contexts-example">One person, several sign names</h3>
+  <p>Tobias Wren is a made-up person. His sister gave him a sign at home. His classmates gave him another, and old friends still use it and a quick spelled T-O-B-Y. His Deaf colleagues gave him the one he uses at work and with anyone new. Friends in France knew him by a sign in French Sign Language while he lived there.</p>
+  <pre><code>"names": [
+  { "id": "toby-home", "name": "Tobias", "aliases": ["Toby"],
+    "kind": "person", "self": true, "form": "other",
+    "description": "A fist knocked twice on the forehead.",
+    "origin": "family", "givenBy": "My older sister", "givenOn": "1994",
+    "from": "1994",
+    "contexts": ["home", "family"], "defaultFor": ["home", "family"],
+    "circle": "My parents, my sister and my cousins",
+    "share": "family" },
+
+  { "id": "toby-school", "name": "Tobias", "aliases": ["Toby"],
+    "kind": "person", "self": true, "form": "initialized", "letters": "T",
+    "description": "The letter T, shaken beside the ear.",
+    "origin": "community", "givenBy": "Classmates at my school for the deaf",
+    "from": "2000",
+    "contexts": ["school", "friends"], "defaultFor": ["school", "friends"],
+    "circle": "Old friends from school",
+    "share": "community" },
+
+  { "id": "toby-work", "name": "Tobias",
+    "aliases": ["Tobias Wren", "Mr. Wren"],
+    "kind": "person", "self": true, "form": "initialized", "letters": "TW",
+    "description": "The letters T and W, tapped on the shoulder.",
+    "origin": "community", "givenBy": "Deaf colleagues",
+    "from": "2015",
+    "contexts": ["work", "community", "public"],
+    "defaultFor": ["work", "community", "public"],
+    "preferred": true,
+    "circle": "People I work with, and anyone new",
+    "share": "public" },
+
+  { "id": "toby-lsf", "name": "Tobias", "kind": "person", "self": true,
+    "language": "fsl", "form": "descriptive",
+    "description": "Two fingers trace a line over the eyebrow.",
+    "origin": "community", "givenAt": "Lyon, France",
+    "from": "2019", "until": "2022",
+    "contexts": ["friends"],
+    "circle": "Friends from my years in France",
+    "share": "community" }
+]</code></pre>
+  <p>An app signing for Tobias at work says T-O-B-I-A-S and then the T-W sign. On a call with his sister it uses the home sign. With someone it knows nothing about, it spells, then gives the T-W sign, because that is the one he made public. The French sign has an end date, so it is his history and no longer signed as his name. The whole file: <a href="example-contexts.json">example-contexts.json</a>.</p>
+
+  <h3 id="circle-example">A name only close friends use</h3>
+  <p>The author's own names, shown with his permission. Anthony is the name he introduces himself with, everywhere. Mowl is what his close friends call him, and only them.</p>
+  <pre><code>"version": "0.4",
+"names": [
+  { "id": "anthony", "name": "Anthony", "spelling": "ANTHONY",
+    "kind": "person", "self": true,
+    "form": "initialized", "letters": "A",
+    "description": "The letter A, tapped twice on the chest.",
+    "defaultFor": ["home", "family", "school", "work", "community", "public"],
+    "preferred": true, "share": "public" },
+  { "id": "mowl", "name": "Mowl", "spelling": "MOWL",
+    "kind": "person", "self": true, "form": "spelled",
+    "circle": "My close friends", "circleOnly": true,
+    "selfUse": false,
+    "contexts": ["friends"], "share": "community" }
+]</code></pre>
+  <p>An app introducing him signs MY NAME A-N-T-H-O-N-Y, A-A, to anyone, his close friends included, because <code>selfUse</code> is false on Mowl. An app used among his close friends may call him M-O-W-L. An app used anywhere else, or with people it cannot place, uses Anthony. His sister and brother can each have a Mowl record of their own, for their own friends. Those are three different records for three different people, and no app may treat them as one name or match the people by it. The whole file: <a href="example-circles.json">example-circles.json</a>.</p>
+
+  <h3 id="place-example">A place name and its history</h3>
+  <p>Disneyland is signed with Mickey's ears. Walt Disney World is signed with a D on the cheek, where Walt Disney's dimples were. That sign comes from Walt Disney's own sign name, which was well known in his lifetime and survives only in accounts passed on in the Deaf community. Many people now sign Walt Disney World as MICKEY WORLD. That is a drift, not the original sign. This is why a record says where a sign came from and who says so: without the account, the older sign would be lost and the newer one would look like the only one.</p>
+  <pre><code>{ "id": "wdw-d-cheek", "name": "Walt Disney World", "kind": "place",
+  "form": "initialized", "letters": "D",
+  "description": "The letter D on the cheek, where Walt Disney's dimples were. ...",
+  "origin": "community", "region": "US",
+  "contexts": ["public"], "share": "public",
+  "attestations": [
+    { "by": "Anthony Mowl", "role": "community", "how": "account",
+      "on": "2026-12" } ] }</code></pre>
+  <p>The whole entry, in the made-up register below: <a href="example-register/entries/walt-disney-world.json">walt-disney-world.json</a>. It is an example of how a place name's history is written down. The account is Anthony Mowl's. It is not an official sign, and nothing here speaks for Disney.</p>
+
+  <h3 id="register-example">A public record entry, with its sources</h3>
+  <p>Elda Farrow is a made-up teacher who died in 1949. A made-up Deaf club documents her sign name. Two accounts do not agree, so the entry holds both, each with who says so and how they know.</p>
+  <pre><code>{
+  "standard": "https://avatarwhosigns.com/build/sign-names/",
+  "version": "0.3",
+  "profile": "entry",
+  "id": "https://riverbend-deaf-club.example/sign-names/entries/elda-farrow.json",
+  "owner": { "name": "Riverbend Deaf Club history group" },
+  "subject": {
+    "name": "Elda Farrow", "kind": "person",
+    "about": "The first Deaf teacher at Riverbend School for the Deaf.",
+    "born": "1871", "died": "1949"
+  },
+  "listing": {
+    "register": "https://riverbend-deaf-club.example/sign-names/",
+    "entry": "elda-farrow",
+    "by": "organization", "basis": "historical",
+    "verification": "attested", "listed": "2026-12-21",
+    "disputed": true
+  },
+  "language": "ase",
+  "updated": "2026-12-21",
+  "training": false,
+  "terms": "https://avatarwhosigns.com/build/sign-names/#terms",
+  "names": [
+    { "id": "farrow-collar", "name": "Elda Farrow", "kind": "person",
+      "historical": true, "form": "descriptive",
+      "description": "A bent hand drawn across the base of the neck, for the high collar she wore.",
+      "givenBy": "Her pupils", "from": "1896", "until": "1949",
+      "contexts": ["public"], "share": "public",
+      "attestations": [
+        { "by": "Ines Calloway", "role": "student", "how": "account",
+          "on": "2026-11",
+          "toldBy": "Her mother, a pupil of Miss Farrow from 1921 to 1930",
+          "source": 1 },
+        { "by": "Riverbend School for the Deaf", "role": "organization",
+          "how": "published", "on": "1931", "source": 2 }
+      ],
+      "sources": [
+        { "type": "interview",
+          "citation": "Ines Calloway, interviewed in ASL by the Riverbend Deaf Club history group, November 2026. Video kept by the club.",
+          "heldAt": "Riverbend Deaf Club", "consent": true },
+        { "type": "publication",
+          "citation": "The Riverbend Record, yearbook of Riverbend School for the Deaf, 1931, page 14.",
+          "heldAt": "Riverbend School for the Deaf library" }
+      ] },
+
+    { "id": "farrow-f", "name": "Elda Farrow", "kind": "person",
+      "historical": true, "form": "initialized", "letters": "F",
+      "description": "The letter F, tapped twice on the chin.",
+      "givenBy": "Not known",
+      "contexts": ["public"], "share": "public",
+      "attestations": [
+        { "by": "A former pupil who asked not to be named",
+          "role": "student", "how": "first-hand", "on": "2026-10",
+          "note": "Remembers the older girls using this sign in the 1940s.",
+          "source": 1 }
+      ],
+      "sources": [
+        { "type": "interview",
+          "citation": "A former pupil, interviewed in ASL by the Riverbend Deaf Club history group, October 2026. Notes kept by the club.",
+          "heldAt": "Riverbend Deaf Club", "consent": true }
+      ] }
+  ]
+}</code></pre>
+  <p>The made-up register this entry sits in, laid out as section 16 describes: <a href="example-register/register.json">register.json</a>, <a href="example-register/index.json">index.json</a>, <a href="example-register/log.json">log.json</a>, and the entries for <a href="example-register/entries/elda-farrow.json">Elda Farrow</a>, <a href="example-register/entries/riverbend-school.json">her school</a>, <a href="example-register/entries/walt-disney-world.json">Walt Disney World</a> and <a href="example-register/entries/anthony-mowl.json">Anthony Mowl</a>. The last one is real: it is the author's own A-A, as a person lists themself.</p>
+
+  <h2 id="standard">The standard</h2>
+  <p>Everything above is the plain version. What follows is the exact version, for people who build apps. The words MUST, MUST NOT, SHOULD, SHOULD NOT and MAY, in capitals, mean what <a href="#ref-s1">RFC 2119 and RFC 8174</a> say they mean: MUST is a rule with no exceptions, SHOULD is a rule you break only with a good reason you can state, MAY is a free choice.</p>
+  <p>The words used here:</p>
+  <ul>
+    <li><b>Owner</b>: the person a personal profile belongs to, or the community that keeps a regional list.</li>
+    <li><b>Record</b>: one entry in a profile. One written name and one way to sign it.</li>
+    <li><b>App</b>: any software that reads or writes a profile. An app that signs names is a <b>signer</b>. An app that reads signing from a camera is a <b>recognizer</b>. An app that makes or edits profiles is a <b>writer</b>.</li>
+    <li><b>Viewer</b>: a person an app signs to.</li>
+    <li><b>Steward</b>: the person who keeps a profile for a child, for an adult who asked them to, or for someone who has died.</li>
+    <li><b>Setting</b>: where a conversation happens and with whom: at home, at school, among friends, at work, in public.</li>
+    <li><b>Register</b>: a public record of sign names that anyone can read. An <b>entry</b> is one listing in it. The <b>operator</b> is the group that runs it.</li>
+  </ul>
+
+  <h3 id="s1">1. The file</h3>
+  <ol>
+    <li>A profile MUST be one JSON document (<a href="#ref-s2">RFC 8259</a>) in UTF-8. Its top level MUST be an object. A writer MUST NOT put a byte order mark at the start. A reader SHOULD accept a file that has one, by skipping it, and MUST NOT refuse the file for that alone.</li>
+    <li>A profile MUST be valid against <a href="schema.json">the schema</a>. One schema covers 0.2, 0.3 and 0.4, because each draft only adds to the one before. The schema as it stood for 0.2 alone is kept as <a href="schema-0.2.json">schema-0.2.json</a>. A writer MUST NOT produce a profile that is not.</li>
+    <li>A profile MUST NOT be larger than 8 MiB (8,388,608 bytes) and MUST NOT hold more than 5,000 records. The schema sets a longest length for every text field. A sign with its motion inside the file takes about 150 KB, so a profile with more than about fifty of them links to its motion files instead.</li>
+    <li>A profile is data. It MUST NOT contain code, and an app MUST NOT run, load or follow anything in it as code. See <a href="#s13">section 13</a>.</li>
+    <li>A file that holds a profile SHOULD be named <code>sign-names.json</code>.</li>
+  </ol>
+  <div class="table"><table style="min-width:600px">
+    <tr><th>Field</th><th>Needed</th><th>Meaning</th></tr>
+    <tr><td><code>standard</code></td><td>Yes</td><td>This page's address, so an app knows what it is reading</td></tr>
+    <tr><td><code>version</code></td><td>Yes</td><td>The version of this standard the file follows: <code>0.4</code>. A file that says <code>0.3</code> or <code>0.2</code> is still read. See <a href="#s12">section 12</a>.</td></tr>
+    <tr><td><code>profile</code></td><td>Yes</td><td><code>personal</code> for one person's own sign names. <code>regional</code> for a list of the signs a community uses. <code>entry</code> for one entry of a public register.</td></tr>
+    <tr><td><code>id</code></td><td>Regional lists and entries</td><td>The https address where the profile is published. A personal profile has one only if the owner publishes it.</td></tr>
+    <tr><td><code>owner.name</code></td><td>See the note</td><td>The name the owner goes by, in any script. It is never a legal name unless the owner wants it to be. A regional list and a register entry need it. In a 0.3 personal profile an app that does not know it leaves it out, and <code>owner</code> is then an empty object. A 0.2 file needs it: there an app that does not know the owner's name writes the name the owner goes by in that app. A writer MUST NOT make up a real-looking name.</td></tr>
+    <tr><td><code>owner.url</code></td><td>No</td><td>The owner's own web address</td></tr>
+    <tr><td><code>owner.minor</code></td><td>No</td><td>True while the owner is a child</td></tr>
+    <tr><td><code>owner.memorial</code></td><td>No</td><td>True when the owner has died</td></tr>
+    <tr><td><code>owner.key</code></td><td>No</td><td>A public key, for an owner who signs their file. See <a href="#s11">section 11</a>.</td></tr>
+    <tr><td><code>steward</code></td><td>For a child or a memorial</td><td>Who keeps the profile: a <code>name</code> and a <code>role</code> of <code>guardian</code>, <code>representative</code> or <code>family</code></td></tr>
+    <tr><td><code>language</code></td><td>Yes</td><td>The sign language, as an ISO 639-3 code: <code>ase</code> for American Sign Language, <code>bfi</code> for British Sign Language, and so on</td></tr>
+    <tr><td><code>writtenLanguage</code></td><td>No</td><td>The language of the written text, as a BCP 47 tag: <code>en</code>, <code>es-MX</code>, <code>ja</code></td></tr>
+    <tr><td><code>regions</code></td><td>No</td><td>The regions whose signs the owner uses, first choice first, as ISO 3166 codes such as <code>US</code> or <code>US-MD</code></td></tr>
+    <tr><td><code>lists</code></td><td>No</td><td>The addresses of the regional lists the owner picked, first choice first</td></tr>
+    <tr><td><code>updated</code></td><td>Yes</td><td>The date the profile last changed, as <code>2026-12-21</code></td></tr>
+    <tr><td><code>expires</code></td><td>No</td><td>A date after which no copy of the profile is used</td></tr>
+    <tr><td><code>training</code></td><td>Yes</td><td>Always <code>false</code>. It says that nothing in the file is training data unless one record says otherwise.</td></tr>
+    <tr><td><code>terms</code></td><td>Yes</td><td>The address of <a href="#terms">the data terms</a>, so the terms travel with every copy</td></tr>
+    <tr><td><code>names</code></td><td>Yes</td><td>The records</td></tr>
+    <tr><td><code>subject</code>, <code>listing</code></td><td>Entries only</td><td>Who or what a register entry is about, and the facts of the listing. See <a href="#s16">section 16</a>.</td></tr>
+  </table></div>
+
+  <h3 id="s2">2. A record</h3>
+  <div class="table"><table style="min-width:600px">
+    <tr><th>Field</th><th>Needed</th><th>Meaning</th></tr>
+    <tr><td><code>id</code></td><td>Yes</td><td>A short name for the record that never changes, so an app can tell which record was changed, retired or withdrawn. It MUST be different from every other <code>id</code> in the profile.</td></tr>
+    <tr><td><code>name</code></td><td>Yes</td><td>The written name, in any script: Anthony, Frederick, Instagram</td></tr>
+    <tr><td><code>aliases</code></td><td>No</td><td>Other written forms of the same name</td></tr>
+    <tr><td><code>lang</code></td><td>No</td><td>The written language of this record, when it is not the profile's</td></tr>
+    <tr><td><code>spelling</code></td><td>No</td><td>The letters to fingerspell, when they are not the written name as it stands: <code>MACYS</code> for Macy's, or a name written in another script</td></tr>
+    <tr><td><code>kind</code></td><td>Yes</td><td><code>person</code>, <code>place</code>, <code>organization</code>, <code>product</code>, <code>word</code> or <code>other</code>. The list is under this table.</td></tr>
+    <tr><td><code>self</code></td><td>No</td><td>True for the owner's own sign name</td></tr>
+    <tr><td><code>language</code></td><td>No</td><td>The sign language of this record, when it is not the profile's</td></tr>
+    <tr><td><code>form</code></td><td>Yes</td><td><code>spelled</code> (no sign, spell it), <code>lexicalized</code> (a spelling worn into one quick movement of its own), <code>initialized</code> (built on a letter), <code>descriptive</code> (built on how someone or something looks or acts) or <code>other</code></td></tr>
+    <tr><td><code>letters</code></td><td>Initialized signs</td><td>The letter or letters the sign is built on</td></tr>
+    <tr><td><code>description</code></td><td>See below</td><td>The sign in the owner's own plain words: handshape, place on the body, movement</td></tr>
+    <tr><td><code>motion</code></td><td>See below</td><td>The sign itself, as a file in <a href="../motion/">the motion format</a>. See <a href="#s10">section 10</a>.</td></tr>
+    <tr><td><code>region</code></td><td>Regional lists</td><td>Where this sign is used, as an ISO 3166 code</td></tr>
+    <tr><td><code>where</code></td><td>No</td><td>The place or community in plain words, because signs follow schools and communities more than borders: &ldquo;East side of Riverbend&rdquo;</td></tr>
+    <tr><td><code>origin</code></td><td>No</td><td>Where the sign came from: <code>community</code> (given by Deaf community members), <code>family</code> (made up in the family), <code>homesign</code> (made by a deaf person with no sign language around them), <code>self</code> (the owner's own) or <code>other</code></td></tr>
+    <tr><td><code>givenBy</code></td><td>No</td><td>Who gave the sign, only if the owner wants it written down</td></tr>
+    <tr><td><code>circle</code></td><td>No</td><td>The people who know this sign, in the owner's words: &ldquo;My family&rdquo;, &ldquo;Friends in Manchester&rdquo;</td></tr>
+    <tr><td><code>circleOnly</code></td><td>No</td><td>True when only the people in <code>circle</code> use this name. It is used only where that circle is the audience. Needs <code>circle</code>, and is never <code>public</code>. See <a href="#s15">section 15</a>.</td></tr>
+    <tr><td><code>selfUse</code></td><td>No</td><td>False when the owner never introduces themself with this name, though others call them by it. Only on the owner's own records. The default is true.</td></tr>
+    <tr><td><code>preferred</code></td><td>No</td><td>True for the record to use when more than one fits</td></tr>
+    <tr><td><code>contexts</code></td><td>No</td><td>The settings this sign is used in: <code>home</code>, <code>family</code>, <code>school</code>, <code>friends</code>, <code>work</code>, <code>community</code>, <code>public</code>. See <a href="#s15">section 15</a>.</td></tr>
+    <tr><td><code>defaultFor</code></td><td>No</td><td>The settings where this is the sign name to use first</td></tr>
+    <tr><td><code>from</code>, <code>until</code></td><td>No</td><td>When the sign came into use and when it went out of use: a year, a year and month, or a date. A record with <code>until</code> is past.</td></tr>
+    <tr><td><code>givenOn</code>, <code>givenAt</code></td><td>No</td><td>When and where the sign was given</td></tr>
+    <tr><td><code>status</code></td><td>No</td><td><code>current</code> (the default) or <code>retired</code></td></tr>
+    <tr><td><code>retiredOn</code>, <code>replacedBy</code></td><td>No</td><td>For a retired record: the date, and the <code>id</code> of the record used now</td></tr>
+    <tr><td><code>share</code></td><td>Yes</td><td>Who the record is for: <code>private</code>, <code>family</code>, <code>community</code> or <code>public</code>. See <a href="#s4">section 4</a>.</td></tr>
+    <tr><td><code>training</code></td><td>No</td><td>True only if the owner allows this one record to be used as training data. The default is false.</td></tr>
+    <tr><td><code>subjectConsent</code></td><td>No</td><td>For a record that names another person: true when that person agreed to it being shared</td></tr>
+    <tr><td><code>publicFigure</code></td><td>No</td><td>True for a record that names a public figure</td></tr>
+    <tr><td><code>historical</code></td><td>No</td><td>True for a record that names a person who has died, documented with sources</td></tr>
+    <tr><td><code>attestations</code></td><td>Public figures and history</td><td>Who says this is the sign, and how they know. See <a href="#s16">section 16</a>.</td></tr>
+    <tr><td><code>sources</code></td><td>No</td><td>Where each account can be found again: an interview, a book, a film, an archive</td></tr>
+  </table></div>
+  <p>The kinds:</p>
+  <ul>
+    <li><code>person</code>: a person. The owner's own sign name is a <code>person</code> record with <code>self</code> set to true.</li>
+    <li><code>place</code>: a town, a state, a country, a school, a building, a planet.</li>
+    <li><code>organization</code>: a store, a company, a club, a team.</li>
+    <li><code>product</code>: an app, a brand, a thing with a name.</li>
+    <li><code>word</code>: an everyday word that is not a name, signed the owner's own way or a region's way. Birthday is one. So is a word a person made their own sign for.</li>
+    <li><code>other</code>: a name that fits none of these. An app MUST treat an <code>other</code> record like any other record.</li>
+  </ul>
+  <ol>
+    <li>Every record whose <code>form</code> is not <code>spelled</code> MUST have a <code>description</code>, a <code>motion</code>, or both. Both are optional on their own, so an owner can share a sign without putting it into words.</li>
+    <li>A profile MAY hold several records with the same <code>name</code>: one for each sign language, one for each circle of people, a current one and retired ones.</li>
+    <li>At most one current record for the same name and the same sign language SHOULD have <code>preferred</code> set to true.</li>
+    <li>Changes from draft 0.1: <code>motion</code> is now an object that holds the file or points to it, <code>share</code> has <code>community</code> in place of <code>contacts</code> and gains <code>family</code> (an app that brings a 0.1 file forward MUST turn <code>contacts</code> into <code>community</code>, and MUST NOT turn anything into <code>public</code>), and <code>id</code>, <code>profile</code>, <code>training</code> and <code>terms</code> are now needed. A 0.1 file is not a valid 0.2 file.</li>
+    <li>Changes from draft 0.2: nothing is taken away and nothing changes meaning. New and optional on a record: <code>contexts</code>, <code>defaultFor</code>, <code>from</code>, <code>until</code>, <code>givenOn</code>, <code>givenAt</code>, <code>historical</code>, <code>attestations</code>, <code>sources</code>, the form <code>lexicalized</code>, and <code>signer</code> inside <code>motion</code>. New at the top: the profile kind <code>entry</code> with <code>subject</code> and <code>listing</code>. A valid 0.2 file is a valid 0.3 file as it stands.</li>
+    <li>Changes from draft 0.3: nothing is taken away and nothing changes meaning. New and optional on a record: <code>circleOnly</code> and <code>selfUse</code>. New rules: surnames in <a href="#s6">section 6</a>, names one circle uses in <a href="#s15">section 15</a>, and which name is used as relationship data, in section 15 and the data terms. A register entry can now say 0.3 or 0.4. A valid 0.3 file is a valid 0.4 file as it stands.</li>
+  </ol>
+
+  <h3 id="s3">3. Who may publish a sign name</h3>
+  <ol>
+    <li>Only the owner, or a steward the owner or the law has put in that place, may make or change a personal profile. A record with <code>self</code> set to true MUST appear only in that person's own profile.</li>
+    <li>Anyone may keep a record of how they sign another person's name. That record is their own note, in their own profile, with <code>self</code> absent or false. It MUST NOT be shared as <code>public</code>, and MUST NOT allow training, unless the named person agreed (<code>subjectConsent</code>), is a public figure (<code>publicFigure</code>), or has died and the record gives its sources (<code>historical</code>). The schema refuses a file that breaks this. <a href="#s16">Section 16</a> sets the limits on the last two.</li>
+    <li>When an app holds a person's own record and somebody else's record for the same person, it MUST use the person's own record, and it MUST NOT show the other one beside it as a second name for them.</li>
+    <li>An app MUST NOT treat a profile as a person's own unless it is <b>in hand</b> (made in the app by that person, or given to the app by that person as a file, a link or a code) or <b>at their address</b> (fetched over https from the address in its <code>id</code>, at a site the person controls). Any other copy, such as a file passed along by someone else, is <b>unverified</b>. An app MUST say so plainly before a user accepts it, and MUST NOT use an unverified profile to sign a person's sign name to other people.</li>
+    <li>Being at an address proves who controls the address. It does not prove who a person is. An app MUST show the address when a user adds a profile from the web.</li>
+    <li><b>Children.</b> A profile for a child MUST set <code>owner.minor</code> to true and name a <code>steward</code> with the role <code>guardian</code>. No record in it may be <code>public</code> or allow training. The schema refuses a file that breaks this. When the child is grown the profile is theirs alone: the steward MUST hand it over and keep no copy the owner has not agreed to, and the owner MAY retire anything in it.</li>
+    <li><b>People who have died.</b> A profile for a person who has died MUST set <code>owner.memorial</code> to true and name a <code>steward</code>. The share settings the person chose stay as they were. A steward MAY make a record less shared, and MUST NOT make one more shared or allow training, unless the person left written wishes that say so. Retired records stay retired.</li>
+    <li>A person who finds a record about them that they did not agree to can ask the app or the publisher to take it down. An app or publisher that follows this standard MUST have a way to ask, and MUST act on the request without asking the person to hand over their own profile first.</li>
+    <li>This standard is about sign names. A profile gives nobody the right to use a person's face, body, voice or likeness.</li>
+  </ol>
+
+  <h3 id="s4">4. Sharing, consent and taking it back</h3>
+  <div class="table"><table style="min-width:600px">
+    <tr><th><code>share</code></th><th>Who the record is for</th></tr>
+    <tr><td><code>private</code></td><td>The owner alone. The record stays on the owner's own devices and in storage only the owner can open. No other person sees it and no app signs it to a viewer.</td></tr>
+    <tr><td><code>family</code></td><td>The people the owner marks as family or household. The right place for a homesign or a family sign.</td></tr>
+    <tr><td><code>community</code></td><td>The people and groups the owner picks: friends, a class, a Deaf club, a workplace.</td></tr>
+    <tr><td><code>public</code></td><td>Anyone. Only public records may be published at an open address.</td></tr>
+  </table></div>
+  <ol>
+    <li>An app MUST NOT read a profile until the owner has said yes to that app. The yes MUST say which share levels the app gets and whether it is for signing, for recognizing, or both. Saying yes MUST be a plain act by the owner, never a setting that starts switched on and never part of accepting other terms.</li>
+    <li>An app MUST receive only the records its yes covers. A writer or a store that hands records to an app MUST leave the others out of the copy. It is not enough to send them and ask the app to ignore them.</li>
+    <li>An app MUST NOT sign or show a record to a viewer outside that record's <code>share</code> level. When it cannot tell who the viewer is, it MUST treat the viewer as a member of the public.</li>
+    <li>Taking the yes back MUST be as easy as giving it. When the owner takes it back, removes a record, or retires one, the app MUST stop using the records at once and MUST delete every copy, with anything it worked out from them, within 30 days, backups included.</li>
+    <li>An app that fetched a profile from an address MUST remember the address and the time. It SHOULD fetch again at least once every 7 days when it is online. It MUST NOT use a fetched copy that is more than 30 days old, and MUST NOT use any copy after its <code>expires</code> date. It spells instead. A file past its <code>expires</code> date is still a good file. What stops is use: no app signs or recognizes from it. The owner's own writer MUST still open it, so the owner can set a new date or save it again. A newer copy with a later date is used as normal.</li>
+    <li>When a fresh copy no longer has a record, or the address answers 404 or 410, the record is withdrawn and rule 4 applies. A network failure is not a withdrawal. The 30 day limit still runs.</li>
+    <li>An app MUST NOT pass a record to another party. The owner shares with each app themselves.</li>
+    <li>An app MUST be able to show the owner every record it holds from their profile, where it got each one, and when.</li>
+  </ol>
+
+  <h3 id="s5">5. No training</h3>
+  <ol>
+    <li>An app MUST NOT use a record, its description, its motion, or anything worked out from them to train, tune, test or measure a model, and MUST NOT add them to a dataset, unless that record has <code>training</code> set to true.</li>
+    <li>The top-level <code>training</code> field MUST be present and MUST be false. Only a single record can say true. A missing or unreadable value means false.</li>
+    <li>A record with <code>training</code> set to true allows training by the apps that record is shared with, and by nobody else. It does not allow selling the record or passing it on, and the owner can take it back for the future under <a href="#s4">section 4</a>.</li>
+    <li>Every profile MUST carry the <code>terms</code> field, and every copy MUST keep it. An app MUST NOT strip it.</li>
+    <li>An app that says it follows this standard MUST publish, where its users can find it: the version it follows, whether records leave the device, how long it keeps copies, that it does not train on records, and how to ask for deletion.</li>
+    <li>Public does not mean free to take. Rules 1 to 4 hold for a record anyone can read at an open address, and for anyone who reads it, whether or not they say they follow this standard.</li>
+  </ol>
+  <h4 id="terms">The data terms</h4>
+  <p>These are the terms the <code>terms</code> field points to. They are short on purpose. A lawyer has not reviewed them yet, and they will be before version 1.0.</p>
+  <blockquote><p>This profile belongs to its owner. If you hold a copy, you may use a record only to sign or to recognize that name, for the owner and for the people the owner shared it with. You may not use any part of it to train, tune or test a model. You may not copy it into a dataset, sell it or pass it on. The one exception is a record that says <code>"training": true</code>, and then only as the standard allows. You stop using a record and delete it when the owner asks or when the record is withdrawn. You do not infer, log, sell or share which sign name anyone uses for the owner or recognizes, and you do not use it to profile anyone, target ads or map who knows whom, unless the owner said yes to that one use. You do not reveal to anyone which circle a name belongs to. These terms go with every copy.</p></blockquote>
+  <p>A file cannot stop someone who decides to break the rules. What it can do is leave no doubt about what the owner allowed, in every copy, in words a person and a program can both read.</p>
+
+  <h3 id="s6">6. Choosing the sign</h3>
+  <p>When a signer has a written name to sign, in one sign language, to one viewer:</p>
+  <ol>
+    <li>It gathers the records whose <code>name</code>, or one of whose <code>aliases</code>, matches the written name (compared as in <a href="#s12">section 12</a>), whose sign language is the one in use, whose <code>status</code> is current, which have no <code>until</code>, whose <code>share</code> level covers this viewer, and whose <code>contexts</code>, if they have any, include the setting (<a href="#s15">section 15</a>).</li>
+    <li>It takes them from these places, in this order, and stops at the first place that has one:
+      <ol>
+        <li>for a person's name, that person's own profile, in hand or at their address;</li>
+        <li>the profile of the user it is signing for;</li>
+        <li>for a person's name, that person's own entry in a register the user picked, with verification <code>self</code>;</li>
+        <li>the regional lists that user picked, in the order they picked them;</li>
+        <li>other entries in the registers that user picked, in the order they picked them;</li>
+        <li>nothing: it fingerspells.</li>
+      </ol>
+    </li>
+    <li>If one place has several, it uses the one whose <code>defaultFor</code> names the setting. If none does, it uses the one marked <code>preferred</code>. If none is, it uses the one whose <code>region</code> comes first in the user's <code>regions</code>. If that does not settle it and the records are a person's own sign names, it uses the first one in the file: the order of the file is the owner's order. For any other name it asks the user or it fingerspells. It MUST NOT choose by how common a sign is.</li>
+    <li>To fingerspell, it uses <code>spelling</code> if the record has one, and the written name if not, in the manual alphabet of the sign language in use.</li>
+    <li>A signer MUST NOT make up a sign for a name. It MUST NOT use a record from one sign language while signing another.</li>
+    <li><b>Surnames are spelled.</b> In ASL a family name is fingerspelled. It has a sign only when it has become the name of an institution or a public name, such as Gallaudet or Disney, and then that sign is a record of its own (a place, an organization or a public figure). A signer MUST NOT take the sign of a person who shares a surname, or of a family, and use it for someone else with that surname.</li>
+    <li>The first time a signer signs a person's sign name to a viewer who may not know it, it MUST fingerspell the name first and then give the sign name. After that it MAY use the sign name alone.</li>
+    <li>A record with <code>share</code> of <code>family</code>, or with <code>origin</code> of <code>family</code> or <code>homesign</code>, MUST NOT be offered as a person's sign name outside the people it is shared with. Outside them the signer spells.</li>
+    <li><b>Retired means retired.</b> A signer MUST NOT sign a retired record, offer it as a choice, or show it to anyone but the owner. A retired record MUST be <code>private</code>. The schema refuses any other value. A writer MUST keep a retired record only if the owner chooses to keep it, and MUST delete it for good if the owner asks.</li>
+  </ol>
+
+  <h3 id="s7">7. Regional lists</h3>
+  <ol>
+    <li>A regional list is a profile with <code>profile</code> set to <code>regional</code>. Its owner is the group that keeps it: a Deaf club, a school, an association. Every record MUST have a <code>region</code> and MUST be <code>public</code>. A regional list MUST be published at the https address in its <code>id</code>.</li>
+    <li>Nobody needs permission to publish a list, and no list is official. A list counts for a user only when that user picked it. An app MAY offer lists. It MUST NOT apply a list the user has not picked, and it MUST show who keeps each list it offers.</li>
+    <li>A regional list SHOULD be kept by Deaf signers from the region it covers. An app that offers lists SHOULD say who they are.</li>
+    <li>A regional list MUST NOT hold a private person's sign name, a homesign or a family sign. It MAY hold the sign a community uses for a public figure, marked <code>publicFigure</code>. That person's own record still wins under <a href="#s6">section 6</a>.</li>
+    <li>When the lists a user picked hold more than one sign for a name, a signer follows <a href="#s6">section 6</a> to choose one, and MUST let the user see the others and switch.</li>
+    <li>An app that shows signs for looking up, such as a dictionary, MUST show every sign it has for a name with its region and place, and MUST NOT label one of them correct, standard or official.</li>
+    <li>A recognizer SHOULD accept every sign for a name in the lists its user picked, and the user's own.</li>
+    <li>Regions are ISO 3166-1 two-letter country codes (<code>US</code>) or ISO 3166-2 codes for a part of a country (<code>US-MD</code>). Signs do not stop at borders, so a record MAY add <code>where</code> in plain words. An app MUST NOT take a missing sign for a region to mean the nearest region's sign is used there.</li>
+  </ol>
+
+  <h3 id="s8">8. Signs that describe a person</h3>
+  <ol>
+    <li>Many sign names describe how a person looks or acts. The words about such a sign are the owner's. An app MUST show a <code>description</code> exactly as written, only to people the record is shared with, and MUST NOT add to it.</li>
+    <li>An app MUST NOT work out or state what a sign name means, what part of the body it points to, or why it was given, from the description or from the motion.</li>
+    <li>An app MUST NOT use a record to sort, label or search for people by how they look, by disability, by race, by gender or by any other trait.</li>
+    <li>A writer MUST let the owner leave <code>description</code> out and give the motion alone, and MUST NOT fill a description in for them.</li>
+  </ol>
+
+  <h3 id="s9">9. Recognizing a sign name</h3>
+  <ol>
+    <li>A recognizer MUST compare what the camera sees with records on the user's own device, or in storage only that user can open. It MUST NOT send signing, or anything measured from it, to another party to find out whose sign name it is.</li>
+    <li>A recognizer MUST NOT tell anyone that a record exists, whose it is, or the written name it stands for, unless the record is shared with that person.</li>
+    <li>An app MUST NOT use records to find out who a signer is from how they sign, and MUST NOT build a way to look up people by sign across more than one user's records.</li>
+    <li>When a recognizer on the owner's own device sees a retired sign, it MAY understand it. It MUST write or sign the current name, and MUST NOT show that the retired sign was used to anyone but the owner.</li>
+  </ol>
+
+  <h3 id="s10">10. The motion field</h3>
+  <p>A record MAY carry the sign itself as a file in <a href="../motion/">the motion format</a>. It is optional. A record with a description and no motion is a whole record. The motion file can sit inside the profile, so that one file holds everything, or beside it.</p>
+  <p>Inside the profile:</p>
+  <pre><code>"motion": {
+  "data": "(the motion file, in base64)",
+  "format": "https://avatarwhosigns.com/build/motion/",
+  "sha256": "(64 hex digits)",
+  "bytes": 98214,
+  "face": false
+}</code></pre>
+  <p>Beside the profile, or at an address:</p>
+  <pre><code>"motion": {
+  "href": "anthony.motion.json",
+  "format": "https://avatarwhosigns.com/build/motion/",
+  "sha256": "(64 hex digits)",
+  "bytes": 98214
+}</code></pre>
+  <ol>
+    <li><code>motion</code> MUST be an object with exactly one of <code>data</code> or <code>href</code>.</li>
+    <li><code>data</code> MUST be the motion file's exact bytes in base64 (<a href="#ref-s10">RFC 4648</a>, section 4), with padding and with no line breaks or spaces. This is the form to use when a profile has to travel as one file.</li>
+    <li><code>href</code> MUST be a file name next to the profile, with no folders in it, or an https address. It MUST NOT be a <code>data:</code> address. A writer that used to put a <code>data:</code> address in <code>motion</code> under draft 0.1 MUST write the <code>data</code> field in 0.2: the same base64 text, without the <code>data:application/json;base64,</code> in front.</li>
+    <li>An app that also reads 0.1 files SHOULD accept, in a 0.1 file only, a <code>motion</code> that is a file name, an https address or a <code>data:</code> address with base64 JSON, and SHOULD turn it into the 0.2 form when it saves.</li>
+    <li><b>What is hashed.</b> <code>sha256</code> MUST be the SHA-256 (<a href="#ref-s7">RFC 6234</a>) of the motion file's exact bytes, written as 64 lower-case hex digits. For <code>href</code>, those are the bytes of the file as stored or as received, before anything parses them. For <code>data</code>, those are the bytes that come out of decoding the base64, not the base64 text and not the JSON after it has been read and written again. <code>bytes</code> MUST be the count of those same bytes.</li>
+    <li>An app MUST check <code>bytes</code> and <code>sha256</code> before it uses a motion file. If either is wrong the app MUST NOT use the file. It falls back to the description, or it spells.</li>
+    <li>A motion file MUST NOT be larger than 512 KiB (524,288 bytes) and SHOULD NOT run longer than 10 seconds. One sign is about 100 KB in practice. An app MUST stop reading at the limit.</li>
+    <li>A writer that only passes a motion file along MUST keep its bytes as they are. A writer that changes the bytes in any way, by trimming the sign, by adding its own data, or just by reading the JSON and writing it out again with different spacing, has made a new file. It MUST work out <code>sha256</code> and <code>bytes</code> again from the new bytes and write both.</li>
+    <li><b>An app's own data in a motion file.</b> An app MAY keep its own data inside the motion file, such as short hand tracks it uses to recognize the sign when the owner makes it again. An app MUST ignore any field in a motion file that it does not know, and MUST NOT refuse the file because of one. Because the bytes are kept as they are, that data travels with the file. New fields of this kind SHOULD have names that begin with <code>x-</code>, as in <a href="#s12">section 12</a>. Every rule about a record covers this data too: it is not training data, it goes only where the record goes, and it is deleted when the record is.</li>
+    <li><code>format</code> MUST be the address of the motion format. The motion format does not number its versions yet. When it does, <code>formatVersion</code> will carry the number. Until then a writer leaves it out, and an app MUST run the motion format's own checks on the file and refuse one that fails.</li>
+    <li>A motion file is the owner's own body moving. Every rule about a record covers its motion. A motion file MAY leave the face out, and then <code>face</code> is false. A writer MUST ask before it keeps face data in a motion file. Face data means these fields of the motion format: in each frame <code>face</code>, <code>brow</code>, <code>tongue</code>, <code>faceMatrix</code> and <code>facePts</code>, and in <code>neutral</code> the fields <code>face</code> and <code>brow</code>. A file with <code>face</code> false MUST have every one of them null or absent. The direction of the head, the body, the arms and the hands are not face data.</li>
+    <li>An app that fetches a motion file from an address MUST fetch it when it reads the profile, not each time it signs, and MUST follow the fetch rules in <a href="#s11">section 11</a>.</li>
+  </ol>
+
+  <h3 id="s11">11. Where a profile lives and how it moves</h3>
+  <ol>
+    <li><b>On the owner's device.</b> This is the home of a profile. A writer MUST be able to work with no network and no account.</li>
+    <li><b>As a file.</b> The owner gives an app the file <code>sign-names.json</code>. A writer MUST be able to save the whole profile as a file, so the owner can leave any app and take their sign names with them. It MUST also be able to save a copy with only the records at the share levels the owner chooses.</li>
+    <li><b>As a link or a code.</b> A link or a QR code carries the https address of a profile. Shown face to face, it is the plainest way to hand someone your sign name.</li>
+    <li><b>At an address the owner controls.</b> For public records only. The address proposed for a site is <code>/.well-known/sign-names.json</code>. That name is not yet registered with IANA under <a href="#ref-s6">RFC 8615</a>. Registering it is a later step, and the name may change before then. Until then the owner MAY use any https address and give it out themselves.</li>
+    <li>No registry is needed. An app MUST NOT require a profile to be listed anywhere, and MUST NOT require an account with any one service to read or write one. Public registers MAY exist, for people who choose to be listed and for history (<a href="#s16">section 16</a>). No register is the official one, and nobody is put in one without their own yes.</li>
+    <li>An app MUST NOT guess at an address from a person's name, email or phone number, and MUST NOT search the web for people's profiles. Reading a register the user picked is not guessing.</li>
+    <li>A fetch MUST use https with a valid certificate. It MUST NOT send cookies or anything that names the user. It MUST NOT follow a redirect to a different site. It MUST stop at the size limits in sections 1 and 10. A server that fetches for its users MUST NOT fetch from private or local network addresses.</li>
+    <li><b>Signing a file.</b> An owner MAY sign their profile. The signature is an Ed25519 signature (<a href="#ref-s8">RFC 8032</a>) over the exact bytes of the profile file, written in base64url in a file beside it named <code>sign-names.json.sig</code>. The public key goes in <code>owner.key</code> as <code>ed25519:</code> followed by the key in base64url. Nobody has to sign, and a writer MUST NOT make an owner handle keys by hand.</li>
+    <li>A key inside a file proves only that the same hand made this copy and the last one. An app that has seen a key for an owner MUST warn the user when a later copy has a different key, no key or a bad signature, and MUST NOT replace the copy it holds until the user agrees.</li>
+  </ol>
+
+  <h3 id="s12">12. Versions, new fields, languages and scripts</h3>
+  <ol>
+    <li>The version is two numbers with a dot. While the first number is 0 this is a draft, and any draft may change the format. An app MUST read only the versions it was built for.</li>
+    <li>Draft 0.4 only adds to draft 0.3. An app built for 0.4 MUST read 0.3 and 0.2 files, and a writer MUST write <code>0.4</code> for a file that uses <code>circleOnly</code> or <code>selfUse</code>. The schema refuses those fields in a file that says an older version. Draft 0.3 only adds to draft 0.2. An app built for 0.3 MUST read 0.2 files. A writer MAY keep writing <code>0.2</code> for a profile that uses nothing new, and MUST write <code>0.3</code> for a file that uses anything new. An app built only for 0.2 that is given a 0.3 file follows rule 4 below: it uses nothing from it and spells.</li>
+    <li>From 1.0 on, files with the same first number stay readable by the same apps. A change that would break them raises the first number.</li>
+    <li>An app given a version it does not know MUST NOT guess. It uses nothing from the file, says so plainly, and spells.</li>
+    <li>Anyone MAY add their own fields with names that begin with <code>x-</code>. An app MUST ignore an <code>x-</code> field it does not know and MUST NOT refuse a file because of one. A writer that edits a profile MUST keep the <code>x-</code> fields it does not know, for as long as it keeps the record they sit in. An <code>x-</code> field MUST NOT loosen any rule in this standard.</li>
+    <li>An app that meets an unknown value in a field it does know, in a later version of the same first number, MUST leave that record out and treat it as <code>private</code>.</li>
+    <li>Written names MAY be in any script. Written languages are BCP 47 tags (<a href="#ref-s3">RFC 5646</a>). Sign languages are ISO 639-3 codes (<a href="#ref-s4">ISO 639-3</a>). Regions are ISO 3166 codes (<a href="#ref-s5">ISO 3166</a>). Dates are written year, month, day: <code>2026-12-21</code>.</li>
+    <li>To compare written names, an app MUST first put both in Unicode Normalization Form C (<a href="#ref-s9">UAX #15</a>) and ignore the difference between capital and small letters. It MUST NOT match names that are only similar.</li>
+    <li>When a written name is in a script the sign language's manual alphabet does not cover, the signer uses <code>spelling</code>. Without it, it shows the written name and does not invent a spelling.</li>
+    <li>A person who uses more than one sign language MAY keep them in one profile, with <code>language</code> on each record, or in one profile for each language.</li>
+  </ol>
+
+  <h3 id="s13">13. Safety and bad files</h3>
+  <ol>
+    <li>Every text field is plain text. An app MUST show it as plain text. It MUST NOT treat it as HTML, as a link, as a command or as instructions to a program, an AI model included.</li>
+    <li>An app MUST check a profile against the schema before it uses anything in it. A file that is too large, is not valid JSON, has the same key twice in one object, or fails the schema is a bad file.</li>
+    <li>A note on keys used twice. A writer MUST NOT write the same key twice in one object. Most built-in JSON parsers do not report this: they keep the last value and say nothing. A reader SHOULD use a parser, or a check before parsing, that catches it. A reader that cannot MUST take the last value, as its parser does, and is still within this standard.</li>
+    <li>An app MUST NOT use any part of a bad file. It keeps the last good copy it has, within the limits in <a href="#s4">section 4</a>, tells the user in plain words that the new file could not be read, and spells any name it has no good record for.</li>
+    <li>An app MUST NOT fetch any address in a profile except the profile's own <code>id</code>, the addresses in <code>lists</code>, the <code>href</code> of a motion file, and the files of a register the user picked. A <code>url</code> inside <code>sources</code>, <code>subject</code> or <code>listing</code> is for a person to open, never for an app to fetch on its own.</li>
+    <li>A bad or missing profile is never a reason to stop signing. The fallback is always fingerspelling.</li>
+  </ol>
+
+  <h3 id="s14">14. Saying your app follows this standard</h3>
+  <p>An app may say &ldquo;Follows Sign Names 0.4&rdquo; and name its roles (signer, recognizer, writer, list publisher, register operator) when it keeps every MUST and MUST NOT that applies to those roles. Nobody certifies this. It is the app maker's own public promise, and the statement in section 5 is where they make it. The short list:</p>
+  <ul>
+    <li>It spells any name it has no record for, and never makes up a sign.</li>
+    <li>It reads a profile only after a plain yes from the owner, and gets only the records that yes covers.</li>
+    <li>It checks every file against the schema and uses nothing from a bad one.</li>
+    <li>It puts a person's own record above every other source.</li>
+    <li>It never signs or shows a retired record, and never shows a family sign or a homesign outside the people it is shared with.</li>
+    <li>It spells a person's name before the first use of their sign name.</li>
+    <li>It does not train on records and does not pass them on.</li>
+    <li>It stops at once when the owner takes back their yes, and deletes every copy within 30 days.</li>
+    <li>It does not use a fetched copy older than 30 days.</li>
+    <li>It checks the size and the hash of a motion file before using it, and passes the file along byte for byte.</li>
+    <li>It matches signs on the user's own device, and never uses records to work out who someone is.</li>
+    <li>It shows every regional sign it has for a name, and calls none of them the correct one.</li>
+    <li>It lets the owner save their whole profile as a file and leave.</li>
+    <li>It publishes what it does with records and how to ask for deletion.</li>
+    <li>It lets a person keep several sign names, uses the one set for the setting, and never shows a name from one circle to another.</li>
+    <li>With a viewer it knows nothing about, it spells first and uses only a name the owner made public.</li>
+    <li>It never infers, logs, sells or profiles from which sign name someone uses or recognizes, never builds a map of who knows whom from it, never targets ads with it, and never says which circle a name belongs to, unless the owner said yes to that one use.</li>
+  </ul>
+  <p>A register operator keeps the list in <a href="#s16">section 16</a>. The short version:</p>
+  <ul>
+    <li>It lists a living person only by that person's own yes, given for the listing itself, unless the person is a public figure within the limits of section 16.</li>
+    <li>It says in public who decides what is listed, and most of them are Deaf signers of the languages it covers.</li>
+    <li>Every sign of a public figure or a person who has died has its accounts and sources beside it.</li>
+    <li>It shows accounts that disagree side by side, and puts a living person's own record first.</li>
+    <li>It takes a living person's entry down within 7 days of their asking and leaves nothing of it behind.</li>
+    <li>It sells nothing, shows no ads against entries, and does not allow training unless an entry says so.</li>
+    <li>Everything is plain files anyone can copy, with an index, a log of changes, and a copy placed in an archive.</li>
+  </ul>
+
+  <h3 id="s15">15. Several sign names</h3>
+  <p>A person's name has layers, and a profile can hold each one.</p>
+  <div class="table"><table style="min-width:600px">
+    <tr><th>Layer</th><th>In a record</th><th>What it is</th></tr>
+    <tr><td>The written name</td><td><code>name</code>, <code>aliases</code></td><td>The name the person goes by in writing, with its other forms: a short name, a married name, a name in another script. A profile never needs a legal name, and an app MUST NOT ask for one.</td></tr>
+    <tr><td>The spelled name</td><td><code>spelling</code></td><td>The written name on the hands, letter by letter. It can be shorter than the written name.</td></tr>
+    <tr><td>A lexicalized spelling</td><td><code>form</code> of <code>lexicalized</code></td><td>A spelling used so often that the letters run into one movement. It is chosen like a sign name.</td></tr>
+    <tr><td>A sign name</td><td>any other <code>form</code></td><td>A sign for the person. A person can have several.</td></tr>
+  </table></div>
+  <p>The settings a sign name can belong to:</p>
+  <div class="table"><table style="min-width:600px">
+    <tr><th><code>contexts</code></th><th>The setting</th></tr>
+    <tr><td><code>home</code></td><td>The household the person grew up in or lives in. The place of homesigns.</td></tr>
+    <tr><td><code>family</code></td><td>Relatives beyond the household.</td></tr>
+    <tr><td><code>school</code></td><td>School and the people from it, then and now.</td></tr>
+    <tr><td><code>friends</code></td><td>Friends. <code>circle</code> says which: old friends, newer friends, friends in another country.</td></tr>
+    <tr><td><code>work</code></td><td>Work and professional life.</td></tr>
+    <tr><td><code>community</code></td><td>The Deaf community the person belongs to: the club, the association, events.</td></tr>
+    <tr><td><code>public</code></td><td>Anyone, anywhere. A record with <code>public</code> in its <code>contexts</code> fits every setting.</td></tr>
+  </table></div>
+  <ol>
+    <li>A person MAY have any number of sign names in use at once. Each is its own record with <code>self</code> set to true. An app MUST NOT call one of them the real, official or legal one, and MUST NOT call the others nicknames.</li>
+    <li>A writer MUST make adding another sign name as easy as changing one, and MUST NOT make a person choose a single name.</li>
+    <li>A record with <code>contexts</code> MUST be signed and shown only in the settings it lists. A record without <code>contexts</code> is used wherever its <code>share</code> level allows, as in draft 0.2. <code>share</code> says who may have the record. <code>contexts</code> says where the name belongs. A signer needs both to fit.</li>
+    <li><code>circle</code> is the owner's own words for who uses the name. Two records MAY share a setting and differ only in their circle, such as old friends and newer friends. The owner decides which people are in which circle.</li>
+    <li>The setting of a conversation comes from the owner: a setting the owner gave to a contact, a group or a call, or a choice the owner makes at the time. An app MUST NOT work out the setting from what is being said, from a viewer's face or voice, from a place, or from any other data about the people present.</li>
+    <li><code>defaultFor</code> lists the settings where a record is the one to use first. For one sign language and one setting, at most one record that is in use SHOULD list that setting.</li>
+    <li><b>Periods.</b> <code>from</code> and <code>until</code> say when a sign was in use. A record with <code>until</code> is <b>past</b>. A signer MUST NOT sign a past record as a person's name in use. It MAY show it, as history and with its dates, to people the record is shared with. Past is not the same as retired. A retired record is one the owner put away: it is private and nobody else ever sees it (<a href="#s6">section 6</a>).</li>
+    <li>When a name changes, the writer keeps the old record, with <code>until</code> or as <code>retired</code> as the owner chooses, and adds a new one. It MUST NOT change the old record into the new sign, because apps that hold the old one would then sign the wrong thing under the same <code>id</code>.</li>
+    <li><b>Choosing one of a person's own sign names.</b> After the steps of <a href="#s6">section 6</a> have left only the records that fit the viewer, the sign language and the setting, the signer takes, in this order: the record whose <code>defaultFor</code> lists the setting; the record marked <code>preferred</code>; the first record in the file.</li>
+    <li><b>When the setting or the viewer is not known.</b> The signer treats the setting as <code>public</code> and the viewer as a member of the public. Only records with <code>share</code> of <code>public</code> fit, and of those only records with no <code>contexts</code> or with <code>public</code> among them. It spells the name first. Then it takes the record whose <code>defaultFor</code> lists <code>public</code>; if there is none, the one marked <code>preferred</code>; if there is none, the first one in the file. If no record fits, it spells and stops there.</li>
+    <li><b>Signing about someone else.</b> When a user's signer names another person, it uses that person's own record for the setting of this conversation, if the user was given one and the viewer is someone it may be shown to. A name the user knows from one setting MUST NOT be signed to a viewer from another. A user who is family signs the family name to family, and to anyone else the signer gives the person's public name or spells.</li>
+    <li><b>No name leaves its circle.</b> An app MUST NOT show, list, sign or hint at a record to anyone outside its <code>share</code> level and its <code>contexts</code>. It MUST NOT show a person's sign names together as a list of other names for them, except to the owner. A recognizer that sees a sign name from another circle writes the written name and does not say which sign was made. Only the owner can widen a record, by changing its <code>share</code> or adding to its <code>contexts</code>.</li>
+    <li><b>A name one circle uses.</b> A record with <code>circleOnly</code> true is used only where its <code>circle</code> is the audience: a contact, a group or a call the owner placed in that circle. Where the audience is not known, or is mixed, the signer uses the record it would use for the public (rule 10 above). An app outside that circle MUST NOT sign, show or suggest the name.</li>
+    <li><b>Records belong to people, not to names.</b> A record is always read as one owner's record, for that owner's circle. The same written name or the same sign MAY belong to different people in different circles: one family can have several people who are each Mowl to their own friends. An app MUST NOT look a person up by a nickname across profiles, and MUST NOT merge, link or match people because their records share a name or a sign.</li>
+    <li><b>When a name could mean more than one person.</b> Where the people in a conversation know more than one person who could carry the same name, that name is used for none of them. The signer falls back to each person's own name for that setting, and to the public one if it has no other. An app that is not sure SHOULD treat the audience as mixed.</li>
+    <li><b>Which name is used is relationship data.</b> Which of a person's sign names a signer uses, or a viewer recognizes, shows how they know that person. Circle records, and the fact of which name was used, are sensitive data. An app MUST NOT infer, log, sell or share them, MUST NOT use them to profile a person, target ads or build a map of who knows whom, and MUST NOT reveal to anyone which circle a name belongs to, unless the owner opted in to that specific use. That opt-in is its own yes, separate from the yes to read the profile, off until the owner turns it on, and the owner can take it back at any time, with the same effect as in <a href="#s4">section 4</a>.</li>
+    <li><b>Introducing yourself.</b> A record with <code>selfUse</code> false is a name others call the owner by. The owner does not introduce themself with it, and a signer MUST NOT use it when the owner introduces themself, in any setting. It is used only when others in its circle name the owner.</li>
+    <li><b>Introductions.</b> When the owner introduces themself, the signer spells <code>spelling</code>, or <code>name</code> if there is no <code>spelling</code>, and then gives the sign name chosen for that setting: MY NAME A-N-T-H-O-N-Y, A-A. In a sign language the owner has no record for, it spells in that language's manual alphabet and gives no sign name. After the introduction it MAY use the sign name alone with that viewer.</li>
+  </ol>
+
+  <h3 id="s16">16. Public registers</h3>
+  <p>A register is a public record of sign names that anyone can read: people who chose to be listed, public figures, people from history, schools and places. Its purpose is that these names are known to any app without training on anyone, and that they are kept when the people who remember them are gone. Nothing in this section changes sections 1 to 15 for a person who is not listed.</p>
+  <h4 id="s16-who">Who can be listed, and on what ground</h4>
+  <div class="table"><table style="min-width:600px">
+    <tr><th><code>listing.basis</code></th><th>Who or what</th><th>Who may list it</th></tr>
+    <tr><td><code>consent</code></td><td>A living adult, or a person who has died whose steward says yes</td><td>The person themself (<code>by</code> of <code>self</code>), or the steward or family for a person who has died</td></tr>
+    <tr><td><code>publicFigure</code></td><td>A living public figure, without their own entry</td><td>A Deaf school, a Deaf organisation, a historian or community members, with accounts</td></tr>
+    <tr><td><code>historical</code></td><td>A person who has died</td><td>The steward or family, a Deaf school, a Deaf organisation, a historian or community members, with sources</td></tr>
+    <tr><td><code>notPersonal</code></td><td>A school, a place, an organisation, a thing</td><td>The community that uses the sign</td></tr>
+  </table></div>
+  <ol>
+    <li><b>Your own yes.</b> A living person who is not a public figure MUST NOT be listed except by their own act. The yes for a listing is its own yes. Sharing a record with an app, even as <code>public</code>, is not a yes to a register, and an operator MUST NOT take entries from profiles it finds.</li>
+    <li>Before the yes, the operator MUST show the person, in their sign language or in plain writing, exactly what will be public (the written name, the sign, its description, the dates), that anyone can copy it, how to take it back, and what happens then. The yes for showing the <code>motion</code> is separate again (<code>listing.consent.motion</code>), and so is <code>training</code> on a record, which stays false unless the person sets it.</li>
+    <li>Only an adult can be listed. No entry is made for a child, by anyone.</li>
+    <li>A self entry holds only the person's own sign names, and only the ones they chose to list. A family sign, a homesign or a retired sign MUST NOT be in a register. The schema refuses them.</li>
+    <li><b>Public figures.</b> <code>publicFigure</code> covers a person who holds or held public office, or who is widely known for their own public work, and only the sign a Deaf community uses for them in public. It does not cover a person known only in one town, club or school, a person who became known against their will, or a relative of a public figure. An entry on this ground MUST carry accounts or sources, MUST NOT carry training, and holds nothing about the person beyond the name, the sign and one plain line on who they are.</li>
+    <li>A register MUST NOT list a sign for a living person that mocks or insults them. Such a sign MAY be documented as history after the person has died, with its sources.</li>
+    <li>A living public figure can make their own entry at any time. From then on theirs is the one a signer uses (<a href="#s6">section 6</a>), and every register that lists the person MUST show the person's own record first.</li>
+    <li><b>People who have died.</b> The steward or the family come first. For a person who died less than 25 years ago and was not a public figure, only the steward or family may list them, or someone who has their written agreement. After that, a Deaf school, a Deaf organisation, a historian or community members MAY document the person, with sources. The steward of a memorial profile keeps to the wishes the person left (<a href="#s3">section 3</a>).</li>
+    <li>An entry MUST be valid against <a href="schema.json">the schema</a> with <code>profile</code> set to <code>entry</code>. Every record in it is <code>public</code>.</li>
+  </ol>
+  <h4 id="s16-sources">Accounts and sources</h4>
+  <div class="table"><table style="min-width:600px">
+    <tr><th>Field</th><th>Meaning</th></tr>
+    <tr><td><code>givenBy</code>, <code>givenOn</code>, <code>givenAt</code></td><td>Who gave the sign name, when and where, as far as it is known. &ldquo;Not known&rdquo; is a good answer.</td></tr>
+    <tr><td><code>from</code>, <code>until</code></td><td>The years the sign was in use</td></tr>
+    <tr><td><code>attestations</code></td><td>One line for each person or group who says this is the sign: <code>by</code> (who), <code>role</code> (how they stood to the person), <code>how</code> (how they know), <code>on</code> (when they said so), <code>where</code>, <code>toldBy</code> (for an account, who told them), <code>note</code>, and <code>source</code> (the number of the source that holds it)</td></tr>
+    <tr><td><code>how</code></td><td><code>first-hand</code>: they used the sign with the person or saw it used. <code>account</code>: they were told, for example by an elder. <code>published</code>: it comes from a book, a film, a dictionary or another published source.</td></tr>
+    <tr><td><code>sources</code></td><td>Where an account can be found again: <code>type</code> (interview, publication, film, archive, letter, dictionary, other), <code>citation</code> written out in full, <code>date</code>, <code>heldAt</code> (who keeps it), <code>url</code></td></tr>
+  </table></div>
+  <ol>
+    <li>Every record listed as <code>publicFigure</code> or <code>historical</code> MUST have at least one attestation or source. The schema refuses one without.</li>
+    <li><b>An elder's account is a source.</b> It is cited like any other: who told it, to whom, when, where, in which sign language, who first told them if it was passed on, and where the recording or the notes are kept. An interview is listed only with the agreement of the person interviewed (<code>consent</code> set to true), and that person MAY ask to be described and not named.<sup><a href="#ref-23">23</a></sup></li>
+    <li><b>Why provenance.</b> Signs for places drift. Walt Disney World was signed with a D on the cheek, after Walt Disney's own sign name; many now sign it MICKEY WORLD. An entry that records where a sign came from, and how each person knows it (<code>how</code> of <code>account</code> for something they were told), keeps the older sign beside the newer one. Recording a sign's history does not make it official. See the <a href="#place-example">example</a>.</li>
+    <li>An entry MUST NOT say more than its sources do. What is not known is written as not known. A guess is not an account.</li>
+    <li>A motion file in an entry shows a living signer's body. It needs the listed person's own yes, or, when someone else shows the sign, that signer's yes and their name in <code>motion.signer</code>.</li>
+    <li><b>When accounts do not agree.</b> The entry holds each account as its own record, sets <code>listing.disputed</code> to true, and shows them side by side with who says so. An operator or an app MUST NOT mark one as the correct one and MUST NOT drop an account because fewer people give it. The one exception is a living person's own record, which always comes first.</li>
+    <li>Anyone MAY send an operator a further account or a correction. The operator MUST have a public way to do that, and MUST answer.</li>
+  </ol>
+  <h4 id="s16-back">Taking it back</h4>
+  <ol>
+    <li>A living person can take back their listing at any time, without giving a reason, and it MUST be as easy as listing was. The operator MUST remove the entry file within 7 days.</li>
+    <li>After that, nothing of the entry stays. The index keeps one line with the entry's id, the word <code>withdrawn</code> and a date, so that mirrors and apps know to delete it. The log keeps the same and no more. Neither holds the person's name. If the entry's id was made from the name, the operator MUST change the id in that line to one that is not.</li>
+    <li>Mirrors and apps MUST stop using a withdrawn entry at once and delete it within 30 days, as in <a href="#s4">section 4</a>. An operator MUST ask any archive that holds a copy to remove a living person's withdrawn entry, and MUST deposit copies only with archives that will.</li>
+    <li>A living person can have any entry about them that they did not make corrected, or removed when it does not meet the limits on public figures above. The operator MUST decide within 30 days, and while it decides it MUST mark the entry as disputed.</li>
+    <li>For a person who has died, the steward or family decide what stays. Where there is none, the people who govern the register decide, and say why in public.</li>
+    <li>Laws on personal information apply to a register as well, and the operator is the one who has to meet them. Under the European Union's law, for one, consent can be taken back at any time and a person can have their data erased, and the law leaves people who have died to each country.<sup><a href="#ref-24">24</a></sup> Where the law asks for more than this section, the law wins.</li>
+  </ol>
+  <h4 id="s16-operator">What an operator owes</h4>
+  <ol>
+    <li><b>Run by Deaf people.</b> Most of the people who decide what is listed MUST be Deaf signers of the sign languages the register covers. The operator MUST say in public who decides, how they are chosen and how many of them are Deaf signers.<sup><a href="#ref-22">22</a></sup></li>
+    <li><b>Checking.</b> Every entry carries one of these in <code>listing.verification</code>, and the operator MUST say in public how it checks each: <code>self</code> (the operator made sure the person themself made the entry), <code>steward</code> (it made sure the steward or family speak for the person), <code>attested</code> (at least one first-hand account from someone the operator can reach), <code>documented</code> (a published source the operator has seen), <code>unverified</code> (none of these yet). An app MUST show the level with the entry.</li>
+    <li><b>Nobody owns the record.</b> Every entry, the index and the log MUST be open to read without an account, a key or a fee. Anyone MAY copy the whole register and run a mirror. An operator MUST NOT claim rights over the entries, and the terms in <a href="#terms">section 5</a> go with every copy.</li>
+    <li><b>No sale.</b> An operator MUST NOT sell entries or access to them, MUST NOT show ads against them, and MUST NOT charge a person to be listed, corrected or removed.</li>
+    <li><b>No training.</b> An entry is not training data unless one of its records says <code>training</code> is true, and only a person's own entry can say that. Being public changes nothing (<a href="#s5">section 5</a>, rule 6).</li>
+    <li><b>A log of changes.</b> Every listing, change, correction, added account, dispute and withdrawal MUST be written to a public log with its date, the entry's id and the role of who asked. The log MUST NOT hold names.</li>
+    <li><b>Kept for the long run.</b> Entries are plain JSON files. The operator MUST place a full copy with an archive that is independent of it at least once a year, MUST say where, and MUST name who takes the register over if it stops.</li>
+    <li>The operator MUST publish how to reach it, how to ask for a correction or a takedown, and all of the above, in <code>register.json</code>.</li>
+    <li>An operator MUST NOT track who reads which entry beyond what running a web server needs, and MUST NOT require a reader to say who they are.</li>
+  </ol>
+  <h4 id="s16-layout">The files</h4>
+  <p>A register is a folder of plain files on the web. No program has to run on the server.</p>
+  <pre><code>https://example.org/sign-names/
+  register.json        who runs it, how it is governed, its promises
+  index.json           one line for each entry
+  log.json             every change, oldest first
+  entries/
+    elda-farrow.json   one entry in each file
+    ...</code></pre>
+  <ol>
+    <li>All files MUST be served over https, to anyone, with no account, key or cookie, and SHOULD allow caching and reading from other sites' pages.</li>
+    <li><code>register.json</code>, <code>index.json</code> and <code>log.json</code> MUST be valid against <a href="register.schema.json">register.schema.json</a>. Each entry MUST be valid against <a href="schema.json">schema.json</a>.</li>
+    <li>An entry's id (<code>listing.entry</code>) is small letters, digits and hyphens. It never changes, and it MUST NOT be used again for a different entry. The entry lives at <code>entries/</code>, then the id, then <code>.json</code>. An entry is known everywhere by the register's address and this id together.</li>
+    <li>Each line of <code>index.json</code> for a listed entry gives its id, <code>path</code>, written <code>name</code>, <code>kind</code>, sign <code>languages</code>, <code>basis</code>, the date it last changed, and the <code>sha256</code> of the entry file's exact bytes. A line for a withdrawn entry gives only its id, <code>withdrawn</code> and the date.</li>
+    <li>An index file MUST NOT hold more than 10,000 lines. A larger register continues in <code>index-2.json</code> and so on, each named in the <code>next</code> field of the one before.</li>
+    <li>An operator MAY also offer the whole register as one file and name it in <code>register.json</code> as <code>bundle</code>.</li>
+  </ol>
+  <h4 id="s16-mirrors">Mirrors, and more than one register</h4>
+  <ol>
+    <li>There MAY be any number of registers. None is official, and none may claim to be.</li>
+    <li>A mirror is an operator and owes everything above. It MUST keep each entry byte for byte with its <code>listing.register</code> and id, MUST name the register it copies in <code>mirrorOf</code>, MUST fetch the index again at least every 7 days, and MUST remove withdrawn entries within 30 days.</li>
+    <li>When two registers hold entries about the same person, an app shows both with their sources. It MUST NOT merge them into one, and a living person's own entry comes first.</li>
+  </ol>
+  <h4 id="s16-apps">Apps that read a register</h4>
+  <ol>
+    <li>An app MAY offer registers. It uses only the ones its user picked, and MUST show who operates each one.</li>
+    <li>To look a name up, an app fetches the index and the entries and matches on the user's own device. It MUST NOT send the names its user types or signs to a register or to anyone else.</li>
+    <li>An app MUST check an entry's <code>sha256</code> against the index, MUST check the entry against the schema, and keeps to the 7 and 30 day limits of <a href="#s4">section 4</a>.</li>
+    <li>An app MUST show where an entry comes from and its verification level. It MUST NOT present a <code>publicFigure</code> or <code>historical</code> entry as the person's own word.</li>
+    <li>A register entry never outranks a person's own profile, and never brings a name into a circle the owner kept it out of. An app MUST NOT use a register to find a private name for a person, to work out who a signer is, or to link a person's entries to their other records.</li>
+  </ol>
+  <h4 id="s16-not">What this section does not do</h4>
+  <p>It does not create a register, appoint anyone to run one, or make any register official. It does not make a listing a proof of who someone is. It does not give anyone a right over a person's sign name. It sets out how a register has to behave to say it follows this standard.</p>
+
+  <h2 id="credit">Author and credit</h2>
+  <p>The Sign Names standard was conceived and written by <a href="https://www.linkedin.com/in/anthonymowl/">Anthony Mowl</a>, a Deaf native signer of American Sign Language, and is published by him at avatarwhosigns.com. He is its sole author. Copyright &copy; 2026 Anthony Mowl.</p>
+  <p>When you use it, build on it or write about it, credit it this way:</p>
+  <pre><code>Sign Names: an open standard, by Anthony Mowl.
+https://avatarwhosigns.com/build/sign-names/</code></pre>
+  <p>An app that says it follows the standard names it and links to this page.</p>
+
+  <h2 id="licence">Licence</h2>
+  <p>Anyone may use this standard, build it into an app and build on it, with no fee, no key and no need to ask. The proposed licence for the text of this page is <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0</a>. The proposed licence for the schema and the example files is <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>, which means no rights are kept. Both are proposals until this line says otherwise. The licence covers the standard. It does not cover anyone's profile: a profile belongs to its owner, under <a href="#terms">the data terms</a>.</p>
+
+  <h2 id="next">What comes next</h2>
+  <p>Space Is Silent already asks for your sign name, keeps the motion of your hands on your device and lets you give signs to the crew and the planets. It reads and writes this format, so there is a working example to test against.</p>
+  <p>This standard says how a public register must behave. It does not create one. Avatar Who Signs publishes the standard, and whether it will also run a register is not decided. Anyone who meets section 16 may run one.</p>
+  <p>Still open in this draft: the 25 year rule and the other limits in section 16, which need review by Deaf historians and by a lawyer, registering the well-known address, a legal review of the data terms, a version number for the motion format, and a way to describe a sign in parts (handshape, place, movement) that a program can read, for owners who want more than plain words and less than a motion file.</p>
+  <p>This is a draft. If you build sign language software, teach ASL or keep your community's regional signs, write to <a href="mailto:contact@avatarwhosigns.com?subject=Sign%20names%20standard">contact@avatarwhosigns.com</a>.</p>
+
+  <h2 id="references">References</h2>
+  <p>The research behind the Why section.</p>
+  <ol>
+    <li id="ref-1">Padden, C. A. and Gunsauls, D. C. (2003). <a href="https://doi.org/10.1353/sls.2003.0026">How the Alphabet Came to Be Used in a Sign Language</a>. Sign Language Studies 4(1), 10&ndash;33. <a href="https://pages.ucsd.edu/~cpadden/files/SLS2003.pdf">Open copy</a>.</li>
+    <li id="ref-2">Battison, R. (1978). <a href="https://cnlse.es/es/recursos/biblioteca/lexical-borrowing-american-sign-language-0">Lexical Borrowing in American Sign Language</a>. Silver Spring, MD: Linstok Press.</li>
+    <li id="ref-3">B&ouml;rstell, C. (2017). <a href="https://journal.fi/finjol/article/view/153031">Types and trends of name signs in the Swedish Sign Language community</a>. SKY Journal of Linguistics 30, 7&ndash;34. Its second section reviews the studies of name signs in other sign languages.</li>
+    <li id="ref-4">Meadow, K. P. (1977). <a href="https://doi.org/10.1353/sls.1977.0015">Name Signs as Identity Symbols in the Deaf Community</a>. Sign Language Studies 16, 237&ndash;246.</li>
+    <li id="ref-5">Mindess, A. (1990). <a href="https://doi.org/10.1353/sls.1990.0009">What Name Signs Can Tell Us About Deaf Culture</a>. Sign Language Studies 66, 1&ndash;23.</li>
+    <li id="ref-6">Supalla, S. J. (1990). <a href="https://doi.org/10.1353/sls.1990.0006">The Arbitrary Name Sign System in American Sign Language</a>. Sign Language Studies 67, 99&ndash;126.</li>
+    <li id="ref-7">Supalla, S. J. (1992). <a href="https://search.worldcat.org/search?q=bn%3A0915035308">The Book of Name Signs: Naming in American Sign Language</a>. San Diego, CA: DawnSignPress.</li>
+    <li id="ref-8">Day, L. and Sutton-Spence, R. (2010). <a href="https://doi.org/10.1353/sls.2010.0005">British Sign Name Customs</a>. Sign Language Studies 11(1), 22&ndash;54.</li>
+    <li id="ref-9">Goldin-Meadow, S. (2014). <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4123674/">Widening the lens: what the manual modality reveals about language, learning and cognition</a>. Philosophical Transactions of the Royal Society B 369(1651), 20130295.</li>
+    <li id="ref-10">Goldin-Meadow, S. (2020). <a href="https://par.nsf.gov/servlets/purl/10220616">Discovering the Biases Children Bring to Language Learning</a>. Child Development Perspectives 14(4), 195&ndash;201.</li>
+    <li id="ref-11">Lucas, C., Bayley, R. and Valli, C. (2001). <a href="https://gupress.gallaudet.edu/Books/S/Sociolinguistic-Variation-in-American-Sign-Language">Sociolinguistic Variation in American Sign Language</a>. Washington, DC: Gallaudet University Press.</li>
+    <li id="ref-12">McCaskill, C., Lucas, C., Bayley, R. and Hill, J. (2011). <a href="https://gupress.gallaudet.edu/Books/T/The-Hidden-Treasure-of-Black-ASL">The Hidden Treasure of Black ASL: Its History and Structure</a>. Washington, DC: Gallaudet University Press.</li>
+    <li id="ref-13">Stamp, R., Schembri, A., Fenlon, J., Rentelis, R., Woll, B. and Cormier, K. (2014). <a href="https://doi.org/10.1371/journal.pone.0094053">Lexical Variation and Change in British Sign Language</a>. PLoS ONE 9(4), e94053.</li>
+    <li id="ref-14">World Federation of the Deaf and World Association of Sign Language Interpreters (2018). <a href="https://wfdeaf.org/wp-content/uploads/WFD-and-WASLI-Statement-on-Avatar-FINAL-14032018-Updated-14042018.pdf">WFD and WASLI Statement on Use of Signing Avatars</a>. 14 March 2018, updated 14 April 2018.</li>
+    <li id="ref-15">Bragg, D., Koller, O., Bellard, M., Berke, L., Boudreault, P., Braffort, A., Caselli, N., Huenerfauth, M., Kacorri, H., Verhoef, T., Vogler, C. and Morris, M. R. (2019). <a href="https://arxiv.org/abs/1908.08597">Sign Language Recognition, Generation, and Translation: An Interdisciplinary Perspective</a>. ASSETS 2019.</li>
+    <li id="ref-16">Desai, A., De Meulder, M., Hochgesang, J. A., Kocab, A. and Lu, A. X. (2024). <a href="https://aclanthology.org/2024.signlang-1.6/">Systemic Biases in Sign Language AI Research: A Deaf-Led Call to Reevaluate Research Agendas</a>. LREC-COLING 2024 Workshop on the Representation and Processing of Sign Languages, 54&ndash;65.</li>
+    <li id="ref-17">Desai, A., Berger, L., Minakov, F. O., Milan, V., Singh, C., Pumphrey, K., Ladner, R. E., Daum&eacute; III, H., Lu, A. X., Caselli, N. and Bragg, D. (2023). <a href="https://arxiv.org/abs/2304.05934">ASL Citizen: A Community-Sourced Dataset for Advancing Isolated Sign Language Recognition</a>. arXiv:2304.05934.</li>
+    <li id="ref-18">McKee, R. L. and McKee, D. (2000). Name Signs and Identity in New Zealand Sign Language. In M. Metzger (ed.), Bilingualism and Identity in Deaf Communities, 3&ndash;40. Washington, DC: Gallaudet University Press. <a href="https://ssl.gallaudet.edu/gupress/excerpts/BIDC.pdf">Opening pages from the publisher</a>.</li>
+    <li id="ref-19">Paales, L. (2011). <a href="https://doi.org/10.7592/FEJF2011.47.paales">Name Signs for Hearing People</a>. Folklore: Electronic Journal of Folklore 47, 43&ndash;76.</li>
+    <li id="ref-20">Sutton-Spence, R. and Coates, R. <a href="https://www.snsbi.org.uk/Nomina_articles/Nomina_34_Sutton-Spence.pdf">Football Crazy? Place-names and football club-names in British Sign Language</a>. Nomina 34, from page 5.</li>
+    <li id="ref-21">Yale University Library. <a href="https://onlineexhibits.library.yale.edu/s/deaf-culture/page/asd">Deaf: Cultures and Communication, 1600 to the Present</a>. Online exhibit, the page on the American School for the Deaf.</li>
+    <li id="ref-22">Carroll, S. R., Garba, I., Figueroa-Rodr&iacute;guez, O. L., Holbrook, J., Lovett, R., Materechera, S., Parsons, M., Raseroka, K., Rodriguez-Lonebear, D., Rowe, R., Sara, R., Walker, J. D., Anderson, J. and Hudson, M. (2020). <a href="https://doi.org/10.5334/dsj-2020-043">The CARE Principles for Indigenous Data Governance</a>. Data Science Journal 19, 43. Written for Indigenous Peoples' data. Used here as a model, not as a claim that the cases are the same.</li>
+    <li id="ref-23">Oral History Association. <a href="https://oralhistory.org/wp-content/uploads/2025/12/2025-OHA-PrinciplesBP_Best-Practices.pdf">Best Practices</a>, part of its Principles and Best Practices.</li>
+    <li id="ref-24">European Union (2016). <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj">General Data Protection Regulation</a>, Regulation (EU) 2016/679. Article 7(3) on taking consent back, Article 17 on erasure, Recital 27 on people who have died.</li>
+  </ol>
+  <p>The standards this one leans on.</p>
+  <ul>
+    <li id="ref-s1"><a href="https://www.rfc-editor.org/rfc/rfc2119">RFC 2119</a> and <a href="https://www.rfc-editor.org/rfc/rfc8174">RFC 8174</a>: the meaning of MUST, SHOULD and MAY.</li>
+    <li id="ref-s2"><a href="https://www.rfc-editor.org/rfc/rfc8259">RFC 8259</a>: JSON.</li>
+    <li id="ref-s3"><a href="https://www.rfc-editor.org/rfc/rfc5646">RFC 5646</a> (BCP 47): tags for written languages.</li>
+    <li id="ref-s4"><a href="https://iso639-3.sil.org/">ISO 639-3</a>: codes for languages, sign languages included.</li>
+    <li id="ref-s5"><a href="https://www.iso.org/iso-3166-country-codes.html">ISO 3166</a>: codes for countries and their parts.</li>
+    <li id="ref-s6"><a href="https://www.rfc-editor.org/rfc/rfc8615">RFC 8615</a>: well-known addresses, and <a href="https://www.iana.org/assignments/well-known-uris/well-known-uris.xhtml">the IANA list of them</a>.</li>
+    <li id="ref-s7"><a href="https://www.rfc-editor.org/rfc/rfc6234">RFC 6234</a>: SHA-256.</li>
+    <li id="ref-s8"><a href="https://www.rfc-editor.org/rfc/rfc8032">RFC 8032</a>: Ed25519 signatures.</li>
+    <li id="ref-s10"><a href="https://www.rfc-editor.org/rfc/rfc4648">RFC 4648</a>: base64.</li>
+    <li id="ref-s9"><a href="https://unicode.org/reports/tr15/">Unicode Standard Annex #15</a>: normalization forms.</li>
+  </ul>
+</div></section>

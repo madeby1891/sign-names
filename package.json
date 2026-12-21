@@ -15,7 +15,7 @@
     "gen": "node tools/gen-schemas.mjs",
     "build": "node tools/gen-schemas.mjs && tsc -p packages/core && tsc -p packages/cli && tsc -p app && node tools/build-app.mjs",
     "typecheck": "node tools/gen-schemas.mjs --check && tsc -p packages/core --noEmit && tsc -p packages/cli --noEmit && tsc -p app --noEmit && tsc -p tsconfig.test.json",
-    "test": "node --conditions=source --import tsx --test packages/core/test/*.test.ts packages/cli/test/*.test.ts app/test/*.test.ts",
+    "test": "node --conditions=source --import tsx --test packages/core/test/*.test.ts packages/cli/test/*.test.ts app/test/*.test.ts tools/test/*.test.ts",
     "validate-files": "node --conditions=source --import tsx tools/validate-files.ts",
     "spec": "node tools/html-to-spec.mjs",
     "app": "npm run build && node tools/serve.mjs"

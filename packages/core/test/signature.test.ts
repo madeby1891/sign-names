@@ -35,7 +35,7 @@ test("§11.8 one changed byte, another key, or a mangled signature does not veri
   const bytes = utf8Encode(profileText(example("example.json")));
   const sig = await signBytes(bytes, keys.pair.privateKey);
   const tampered = bytes.slice();
-  tampered[10] ^= 1;
+  tampered[10] = tampered[10]! ^ 1;
   assert.equal(await verifyBytes(tampered, sig, keys.publicKey), false);
   assert.equal(await verifyBytes(bytes, sig, other.publicKey), false);
   assert.equal(await verifyBytes(bytes, sig.slice(1), keys.publicKey), false);
