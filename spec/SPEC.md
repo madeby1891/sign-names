@@ -11,6 +11,8 @@ A sign name belongs to one person, and the people who know it are the people who
 
 © 2026 Anthony Mowl. [How to credit this standard](#credit).
 
+**Open source.** The standard, its schemas, reference code with no dependencies and a command-line checker are on GitHub: [github.com/madeby1891/sign-names](https://github.com/madeby1891/sign-names). [My Sign Names](https://madeby1891.github.io/sign-names/) is a free web profile built on it: keep your own sign names, and the signs you use for the people, places and things in your life, in one file on your own device.
+
 ## <a id="why"></a>Why
 
 In American Sign Language, ordinary words are signed and names are mostly spelled: people, places, stores, apps. ASL fingerspells more than most sign languages, and it keeps spelling many brand names that other sign languages have signs for.<sup><a href="#ref-1">1</a></sup> Some spellings wear down over the years until they are signs of their own.<sup><a href="#ref-2">2</a></sup> So the working rule is simple. A name is spelled unless a sign for it exists.
@@ -745,9 +747,13 @@ An app that says it follows the standard names it and links to this page.
 
 ## <a id="licence"></a>Licence
 
-Anyone may use this standard, build it into an app and build on it, with no fee, no key and no need to ask. The proposed licence for the text of this page is [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). The proposed licence for the schema and the example files is [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), which means no rights are kept. Both are proposals until this line says otherwise. The licence covers the standard. It does not cover anyone's profile: a profile belongs to its owner, under [the data terms](#terms).
+Anyone may use this standard, build it into an app and build on it, with no fee, no key and no need to ask. The text of this page is under Creative Commons Attribution 4.0. The schema, the example files and the reference code are in the [open repository](https://github.com/madeby1891/sign-names) under the Apache License 2.0, which keeps the credit line with every copy and gives every user a patent licence from every contributor. The licence covers the standard. It does not cover anyone's profile: a profile belongs to its owner, under the data terms.
+
+Anthony Mowl has the final say on what the standard says and when a version is published. Proposals are open to everyone, as issues and pull requests in the repository. [How decisions are made](https://github.com/madeby1891/sign-names/blob/main/GOVERNANCE.md).
 
 ## <a id="next"></a>What comes next
+
+The reference code is open. [The repository](https://github.com/madeby1891/sign-names) has a checker for files, the rules of section 6 as code that explains each choice it makes, file signing, and a recognizer that runs on the device. [My Sign Names](https://madeby1891.github.io/sign-names/) is the first app built on it that is not a game: a web profile for your own sign names and for the people, places and things you sign. Building it turned up questions this draft does not answer yet. They are listed in the repository's [roadmap](https://github.com/madeby1891/sign-names/blob/main/docs/roadmap.md).
 
 Space Is Silent already asks for your sign name, keeps the motion of your hands on your device and lets you give signs to the crew and the planets. It reads and writes this format, so there is a working example to test against.
 
