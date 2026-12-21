@@ -1,0 +1,28 @@
+{
+  "name": "sign-names",
+  "private": true,
+  "description": "Sign Names: an open standard, by Anthony Mowl. Reference code, schemas, examples and the My Sign Names web profile.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "workspaces": [
+    "packages/core",
+    "packages/cli"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "gen": "node tools/gen-schemas.mjs",
+    "build": "node tools/gen-schemas.mjs && tsc -p packages/core && tsc -p packages/cli && tsc -p app && node tools/build-app.mjs",
+    "typecheck": "node tools/gen-schemas.mjs --check && tsc -p packages/core --noEmit && tsc -p packages/cli --noEmit && tsc -p app --noEmit && tsc -p tsconfig.test.json",
+    "test": "node --conditions=source --import tsx --test packages/core/test/*.test.ts packages/cli/test/*.test.ts app/test/*.test.ts",
+    "validate-files": "node --conditions=source --import tsx tools/validate-files.ts",
+    "spec": "node tools/html-to-spec.mjs",
+    "app": "npm run build && node tools/serve.mjs"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "@types/node": "^20.19.0"
+  }
+}

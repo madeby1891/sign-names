@@ -1,0 +1,20 @@
+{
+  "standard": "https://avatarwhosigns.com/build/sign-names/",
+  "version": "0.2",
+  "profile": "regional",
+  "x-note": "Riverbend Deaf Club, Corner Mart and Riverbend are made up. The address is an example and nothing is published there.",
+  "id": "https://riverbend-deaf-club.example/.well-known/sign-names.json",
+  "owner": { "name": "Riverbend Deaf Club", "url": "https://riverbend-deaf-club.example/" },
+  "language": "ase",
+  "writtenLanguage": "en",
+  "regions": ["US-MD"],
+  "updated": "2026-12-21",
+  "training": false,
+  "terms": "https://avatarwhosigns.com/build/sign-names/#terms",
+  "names": [
+    { "id": "corner-mart-east", "name": "Corner Mart", "kind": "organization", "form": "initialized", "letters": "CM", "description": "The letters C and M, side by side.", "region": "US-MD", "where": "East side of Riverbend", "origin": "community", "share": "public" },
+    { "id": "corner-mart-west", "name": "Corner Mart", "kind": "organization", "form": "other", "description": "A bent hand tapped on the opposite elbow.", "region": "US-MD", "where": "West side of Riverbend, and the school", "origin": "community", "share": "public" },
+    { "id": "riverbend", "name": "Riverbend", "kind": "place", "form": "initialized", "letters": "R", "description": "The letter R, moved in a wave.", "region": "US-MD", "origin": "community", "share": "public" },
+    { "id": "birthday", "name": "birthday", "kind": "word", "form": "other", "description": "The middle finger touches the chin, then the chest.", "region": "US-MD", "where": "Riverbend", "origin": "community", "share": "public" }
+  ]
+}

@@ -1,0 +1,7 @@
+node_modules/
+dist/
+app/dist/
+*.tsbuildinfo
+.DS_Store
+# keys made by `sign-names keygen` are private: never commit one
+*.key.json

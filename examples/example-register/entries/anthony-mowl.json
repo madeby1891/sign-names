@@ -1,0 +1,36 @@
+{
+  "standard": "https://avatarwhosigns.com/build/sign-names/",
+  "version": "0.3",
+  "profile": "entry",
+  "x-note": "The register in this folder is an example and is not running. This entry is real: Anthony Mowl wrote the standard and put his own sign name here to show what a self entry looks like.",
+  "id": "https://riverbend-deaf-club.example/sign-names/entries/anthony-mowl.json",
+  "owner": {
+    "name": "Anthony Mowl"
+  },
+  "subject": {
+    "name": "Anthony Mowl",
+    "kind": "person",
+    "about": "Deaf developer. Author of the sign names standard."
+  },
+  "listing": {
+    "register": "https://riverbend-deaf-club.example/sign-names/",
+    "entry": "anthony-mowl",
+    "by": "self",
+    "basis": "consent",
+    "consent": {
+      "given": "2026-12-21",
+      "by": "self",
+      "motion": false
+    },
+    "verification": "self",
+    "listed": "2026-12-21"
+  },
+  "language": "ase",
+  "writtenLanguage": "en",
+  "updated": "2026-12-21",
+  "training": false,
+  "terms": "https://avatarwhosigns.com/build/sign-names/#terms",
+  "names": [
+    {"id": "anthony", "name": "Anthony", "aliases": ["Anthony Mowl"], "spelling": "ANTHONY", "kind": "person", "self": true, "form": "initialized", "letters": "A", "description": "The letter A, tapped twice on the chest.", "contexts": ["public"], "defaultFor": ["public"], "preferred": true, "share": "public"}
+  ]
+}

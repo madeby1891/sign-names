@@ -1,0 +1,20 @@
+{
+  "name": "@sign-names/core",
+  "version": "0.4.0",
+  "description": "Reference code for Sign Names: an open standard, by Anthony Mowl. Validate, choose, export, motion checks, file signatures, on-device tracks. Zero dependencies.",
+  "license": "Apache-2.0",
+  "author": "Anthony Mowl",
+  "homepage": "https://avatarwhosigns.com/build/sign-names/",
+  "repository": { "type": "git", "url": "https://github.com/madeby1891/sign-names.git", "directory": "packages/core" },
+  "type": "module",
+  "sideEffects": false,
+  "engines": { "node": ">=20" },
+  "exports": {
+    ".": {
+      "source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "src"]
+}

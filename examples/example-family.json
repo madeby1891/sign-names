@@ -1,0 +1,20 @@
+{
+  "standard": "https://avatarwhosigns.com/build/sign-names/",
+  "version": "0.2",
+  "profile": "personal",
+  "x-note": "Mara Quill is a made-up person. Nobody in this file is real.",
+  "owner": { "name": "Mara Quill" },
+  "language": "ase",
+  "writtenLanguage": "en",
+  "regions": ["US-MD", "US"],
+  "updated": "2026-12-21",
+  "training": false,
+  "terms": "https://avatarwhosigns.com/build/sign-names/#terms",
+  "names": [
+    { "id": "mara", "name": "Mara", "kind": "person", "self": true, "form": "initialized", "letters": "M", "description": "The letter M, brushed twice on the shoulder.", "origin": "community", "givenBy": "Friends at my Deaf club", "preferred": true, "share": "public" },
+    { "id": "mara-home", "name": "Mara", "kind": "person", "self": true, "form": "other", "description": "A flat hand patted twice on the top of the head.", "origin": "family", "givenBy": "My grandmother", "status": "retired", "retiredOn": "2019-06-01", "replacedBy": "mara", "share": "private" },
+    { "id": "mara-bsl", "name": "Mara", "kind": "person", "self": true, "language": "bfi", "form": "other", "description": "Two fingers drawn down the cheek.", "origin": "community", "circle": "Friends in Manchester", "share": "community" },
+    { "id": "grandma", "name": "Grandma Inez", "aliases": ["Grandma"], "kind": "person", "form": "other", "description": "A pinch at the ear, for her earrings. I made it up when I was three.", "origin": "homesign", "circle": "My family", "share": "family" },
+    { "id": "cabin", "name": "The cabin", "kind": "place", "form": "other", "description": "Both hands make a roof, then one hand points north.", "origin": "family", "circle": "My family", "share": "family" }
+  ]
+}

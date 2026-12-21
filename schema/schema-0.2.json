@@ -1,0 +1,711 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://avatarwhosigns.com/build/sign-names/schema-0.2.json",
+  "$comment": "Sign Names: an open standard, by Anthony Mowl. Copyright 2026 Anthony Mowl. https://avatarwhosigns.com/build/sign-names/",
+  "title": "Sign names profile, draft 0.2",
+  "description": "A profile of sign names kept by its owner, or a regional list kept by a community. The rules that a schema cannot check are on https://avatarwhosigns.com/build/sign-names/",
+  "type": "object",
+  "required": [
+    "standard",
+    "version",
+    "profile",
+    "owner",
+    "language",
+    "updated",
+    "training",
+    "terms",
+    "names"
+  ],
+  "properties": {
+    "standard": {
+      "const": "https://avatarwhosigns.com/build/sign-names/"
+    },
+    "version": {
+      "const": "0.2"
+    },
+    "profile": {
+      "enum": [
+        "personal",
+        "regional"
+      ],
+      "description": "personal: one person's own sign names. regional: the signs a community uses, kept by that community."
+    },
+    "id": {
+      "$ref": "#/$defs/httpsUrl",
+      "description": "The address where this profile is published, if it is published."
+    },
+    "owner": {
+      "$ref": "#/$defs/owner"
+    },
+    "steward": {
+      "$ref": "#/$defs/steward"
+    },
+    "language": {
+      "$ref": "#/$defs/signLanguage"
+    },
+    "writtenLanguage": {
+      "$ref": "#/$defs/writtenLanguage"
+    },
+    "regions": {
+      "type": "array",
+      "maxItems": 20,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/region"
+      },
+      "description": "The regions whose signs the owner uses, first choice first."
+    },
+    "lists": {
+      "type": "array",
+      "maxItems": 20,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/httpsUrl"
+      },
+      "description": "Regional lists the owner picked, first choice first."
+    },
+    "updated": {
+      "$ref": "#/$defs/date"
+    },
+    "expires": {
+      "$ref": "#/$defs/date",
+      "description": "After this date no copy of the profile is used."
+    },
+    "training": {
+      "const": false,
+      "description": "The default for every record: not training data. Only a single record can say true."
+    },
+    "terms": {
+      "const": "https://avatarwhosigns.com/build/sign-names/#terms"
+    },
+    "names": {
+      "type": "array",
+      "maxItems": 5000,
+      "items": {
+        "$ref": "#/$defs/record"
+      }
+    }
+  },
+  "patternProperties": {
+    "^x-": {}
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "description": "A profile for a child or for a person who has died names the person who keeps it.",
+      "if": {
+        "properties": {
+          "owner": {
+            "anyOf": [
+              {
+                "required": [
+                  "minor"
+                ],
+                "properties": {
+                  "minor": {
+                    "const": true
+                  }
+                }
+              },
+              {
+                "required": [
+                  "memorial"
+                ],
+                "properties": {
+                  "memorial": {
+                    "const": true
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "steward"
+        ]
+      }
+    },
+    {
+      "description": "A child's records are never public and never training data.",
+      "if": {
+        "properties": {
+          "owner": {
+            "required": [
+              "minor"
+            ],
+            "properties": {
+              "minor": {
+                "const": true
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "names": {
+            "items": {
+              "properties": {
+                "share": {
+                  "enum": [
+                    "private",
+                    "family",
+                    "community"
+                  ]
+                },
+                "training": {
+                  "const": false
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "description": "A memorial profile is never training data.",
+      "if": {
+        "properties": {
+          "owner": {
+            "required": [
+              "memorial"
+            ],
+            "properties": {
+              "memorial": {
+                "const": true
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "names": {
+            "items": {
+              "properties": {
+                "training": {
+                  "const": false
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "description": "A regional list has an address, and every record is public, has a region, and is nobody's own sign name or home sign.",
+      "if": {
+        "properties": {
+          "profile": {
+            "const": "regional"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "id"
+        ],
+        "not": {
+          "required": [
+            "steward"
+          ]
+        },
+        "properties": {
+          "owner": {
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "minor"
+                  ]
+                },
+                {
+                  "required": [
+                    "memorial"
+                  ]
+                }
+              ]
+            }
+          },
+          "names": {
+            "items": {
+              "required": [
+                "region"
+              ],
+              "properties": {
+                "share": {
+                  "const": "public"
+                },
+                "self": {
+                  "const": false
+                },
+                "status": {
+                  "const": "current"
+                },
+                "origin": {
+                  "enum": [
+                    "community",
+                    "other"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "httpsUrl": {
+      "type": "string",
+      "pattern": "^https://[^\\s]+$",
+      "maxLength": 2048
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "signLanguage": {
+      "type": "string",
+      "pattern": "^[a-z]{3}$",
+      "description": "ISO 639-3 code of a sign language: ase, bfi, and so on."
+    },
+    "writtenLanguage": {
+      "type": "string",
+      "pattern": "^[A-Za-z]{2,8}(-[A-Za-z0-9]{1,8})*$",
+      "maxLength": 35,
+      "description": "BCP 47 tag for the written text: en, es-MX, ja, and so on."
+    },
+    "region": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}(-[A-Z0-9]{1,3})?$",
+      "description": "ISO 3166-1 alpha-2 country code, or ISO 3166-2 code for a part of a country: US, US-MD, GB-SCT."
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "owner": {
+      "type": "object",
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "$ref": "#/$defs/text"
+        },
+        "url": {
+          "$ref": "#/$defs/httpsUrl"
+        },
+        "minor": {
+          "type": "boolean",
+          "description": "True while the owner is a child."
+        },
+        "memorial": {
+          "type": "boolean",
+          "description": "True when the owner has died."
+        },
+        "key": {
+          "type": "string",
+          "pattern": "^ed25519:[A-Za-z0-9_-]{43}$",
+          "description": "Optional public key for a detached signature."
+        }
+      },
+      "patternProperties": {
+        "^x-": {}
+      },
+      "additionalProperties": false
+    },
+    "steward": {
+      "type": "object",
+      "required": [
+        "name",
+        "role"
+      ],
+      "properties": {
+        "name": {
+          "$ref": "#/$defs/text"
+        },
+        "role": {
+          "enum": [
+            "guardian",
+            "representative",
+            "family"
+          ]
+        }
+      },
+      "patternProperties": {
+        "^x-": {}
+      },
+      "additionalProperties": false
+    },
+    "motion": {
+      "type": "object",
+      "description": "The sign as a motion file. Exactly one of href (a file beside the profile, or an https address) or data (the file itself, inside the profile).",
+      "required": [
+        "format",
+        "sha256",
+        "bytes"
+      ],
+      "oneOf": [
+        {
+          "required": [
+            "href"
+          ]
+        },
+        {
+          "required": [
+            "data"
+          ]
+        }
+      ],
+      "properties": {
+        "href": {
+          "type": "string",
+          "maxLength": 2048,
+          "anyOf": [
+            {
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,127}$"
+            },
+            {
+              "pattern": "^https://[^\\s]+$"
+            }
+          ],
+          "description": "A file name next to the profile, with no folders, or an https address. Never a data: address."
+        },
+        "data": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 699052,
+          "pattern": "^[A-Za-z0-9+/]+={0,2}$",
+          "contentEncoding": "base64",
+          "contentMediaType": "application/json",
+          "description": "The motion file's exact bytes in base64 (RFC 4648 section 4, with padding, no line breaks)."
+        },
+        "format": {
+          "const": "https://avatarwhosigns.com/build/motion/"
+        },
+        "formatVersion": {
+          "type": "string",
+          "maxLength": 16
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$",
+          "description": "SHA-256 of the motion file's exact bytes, in lower-case hex. For data, the bytes after base64 decoding."
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 524288,
+          "description": "The size of the motion file in bytes. For data, the size after base64 decoding."
+        },
+        "face": {
+          "type": "boolean",
+          "description": "False when the motion file carries no face data."
+        }
+      },
+      "patternProperties": {
+        "^x-": {}
+      },
+      "additionalProperties": false
+    },
+    "record": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "kind",
+        "form",
+        "share"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$",
+          "description": "A name for this record that stays the same for its whole life."
+        },
+        "name": {
+          "$ref": "#/$defs/text"
+        },
+        "aliases": {
+          "type": "array",
+          "maxItems": 20,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "lang": {
+          "$ref": "#/$defs/writtenLanguage"
+        },
+        "spelling": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100,
+          "description": "The letters to fingerspell, when they differ from the written name."
+        },
+        "kind": {
+          "enum": [
+            "person",
+            "place",
+            "organization",
+            "product",
+            "word",
+            "other"
+          ]
+        },
+        "self": {
+          "type": "boolean",
+          "default": false
+        },
+        "subjectConsent": {
+          "type": "boolean",
+          "default": false,
+          "description": "True when the person this record names agreed to it being shared."
+        },
+        "publicFigure": {
+          "type": "boolean",
+          "default": false
+        },
+        "language": {
+          "$ref": "#/$defs/signLanguage"
+        },
+        "form": {
+          "enum": [
+            "spelled",
+            "initialized",
+            "descriptive",
+            "other"
+          ]
+        },
+        "letters": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000
+        },
+        "motion": {
+          "$ref": "#/$defs/motion"
+        },
+        "region": {
+          "$ref": "#/$defs/region"
+        },
+        "where": {
+          "$ref": "#/$defs/text",
+          "description": "The place or community in plain words."
+        },
+        "origin": {
+          "enum": [
+            "community",
+            "family",
+            "homesign",
+            "self",
+            "other"
+          ]
+        },
+        "givenBy": {
+          "$ref": "#/$defs/text"
+        },
+        "circle": {
+          "$ref": "#/$defs/text",
+          "description": "The people who know this sign, in the owner's words."
+        },
+        "preferred": {
+          "type": "boolean",
+          "default": false
+        },
+        "status": {
+          "enum": [
+            "current",
+            "retired"
+          ],
+          "default": "current"
+        },
+        "retiredOn": {
+          "$ref": "#/$defs/date"
+        },
+        "replacedBy": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"
+        },
+        "share": {
+          "enum": [
+            "private",
+            "family",
+            "community",
+            "public"
+          ]
+        },
+        "training": {
+          "type": "boolean",
+          "default": false
+        }
+      },
+      "patternProperties": {
+        "^x-": {}
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "description": "A sign needs its description or its motion. Only a spelled name can do without.",
+          "if": {
+            "properties": {
+              "form": {
+                "enum": [
+                  "initialized",
+                  "descriptive",
+                  "other"
+                ]
+              }
+            }
+          },
+          "then": {
+            "anyOf": [
+              {
+                "required": [
+                  "description"
+                ]
+              },
+              {
+                "required": [
+                  "motion"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "description": "An initialized sign says which letters it is built on.",
+          "if": {
+            "properties": {
+              "form": {
+                "const": "initialized"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "letters"
+            ]
+          }
+        },
+        {
+          "description": "A retired sign stays private, is never the preferred one and is never training data.",
+          "if": {
+            "required": [
+              "status"
+            ],
+            "properties": {
+              "status": {
+                "const": "retired"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "share": {
+                "const": "private"
+              },
+              "preferred": {
+                "const": false
+              },
+              "training": {
+                "const": false
+              }
+            }
+          }
+        },
+        {
+          "description": "Only a person's record can be the owner's own sign name.",
+          "if": {
+            "required": [
+              "self"
+            ],
+            "properties": {
+              "self": {
+                "const": true
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "kind": {
+                "const": "person"
+              }
+            }
+          }
+        },
+        {
+          "description": "Another person's sign name is not made public or used for training unless that person agreed, or the person is a public figure.",
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "person"
+              }
+            },
+            "not": {
+              "required": [
+                "self"
+              ],
+              "properties": {
+                "self": {
+                  "const": true
+                }
+              }
+            }
+          },
+          "then": {
+            "anyOf": [
+              {
+                "properties": {
+                  "share": {
+                    "enum": [
+                      "private",
+                      "family",
+                      "community"
+                    ]
+                  },
+                  "training": {
+                    "const": false
+                  }
+                }
+              },
+              {
+                "required": [
+                  "subjectConsent"
+                ],
+                "properties": {
+                  "subjectConsent": {
+                    "const": true
+                  }
+                }
+              },
+              {
+                "required": [
+                  "publicFigure"
+                ],
+                "properties": {
+                  "publicFigure": {
+                    "const": true
+                  },
+                  "training": {
+                    "const": false
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

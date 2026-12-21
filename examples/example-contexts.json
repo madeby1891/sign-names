@@ -1,0 +1,25 @@
+{
+  "standard": "https://avatarwhosigns.com/build/sign-names/",
+  "version": "0.3",
+  "profile": "personal",
+  "x-note": "Tobias Wren is a made-up person. Nobody in this file is real.",
+  "owner": {
+    "name": "Tobias Wren"
+  },
+  "language": "ase",
+  "writtenLanguage": "en",
+  "regions": [
+    "US-MD",
+    "US"
+  ],
+  "updated": "2026-12-21",
+  "training": false,
+  "terms": "https://avatarwhosigns.com/build/sign-names/#terms",
+  "names": [
+    {"id": "toby-home", "name": "Tobias", "aliases": ["Toby"], "kind": "person", "self": true, "form": "other", "description": "A fist knocked twice on the forehead.", "origin": "family", "givenBy": "My older sister", "givenOn": "1994", "givenAt": "At home", "from": "1994", "contexts": ["home", "family"], "defaultFor": ["home", "family"], "circle": "My parents, my sister and my cousins", "share": "family"},
+    {"id": "toby-school", "name": "Tobias", "aliases": ["Toby"], "kind": "person", "self": true, "form": "initialized", "letters": "T", "description": "The letter T, shaken beside the ear.", "origin": "community", "givenBy": "Classmates at my school for the deaf", "givenOn": "2000", "givenAt": "In the dorm", "from": "2000", "contexts": ["school", "friends"], "defaultFor": ["school", "friends"], "circle": "Old friends from school", "share": "community"},
+    {"id": "toby-work", "name": "Tobias", "aliases": ["Tobias Wren", "Mr. Wren"], "kind": "person", "self": true, "form": "initialized", "letters": "TW", "description": "The letters T and W, tapped on the shoulder.", "origin": "community", "givenBy": "Deaf colleagues", "givenOn": "2015", "from": "2015", "contexts": ["work", "community", "public"], "defaultFor": ["work", "community", "public"], "preferred": true, "circle": "People I work with, and anyone new", "share": "public"},
+    {"id": "toby-lsf", "name": "Tobias", "kind": "person", "self": true, "language": "fsl", "form": "descriptive", "description": "Two fingers trace a line over the eyebrow.", "origin": "community", "givenBy": "Friends at a Deaf club in Lyon", "givenOn": "2019", "givenAt": "Lyon, France", "from": "2019", "until": "2022", "contexts": ["friends"], "circle": "Friends from my years in France", "share": "community"},
+    {"id": "toby-spelled", "name": "Toby", "kind": "person", "self": true, "form": "lexicalized", "spelling": "TOBY", "description": "T-O-B-Y run together in one quick movement.", "origin": "community", "from": "2000", "contexts": ["friends"], "circle": "Old friends from school", "share": "community"}
+  ]
+}

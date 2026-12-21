@@ -1,0 +1,21 @@
+{
+  "standard": "https://avatarwhosigns.com/build/sign-names/",
+  "version": "0.4",
+  "profile": "personal",
+  "x-note": "Anthony Mowl's own names, shown with his permission. Mowl is what his close friends call him. He never introduces himself as Mowl: his family has many Mowls, and his sister and brother are each Mowl to their own friends.",
+  "owner": {
+    "name": "Anthony Mowl"
+  },
+  "language": "ase",
+  "writtenLanguage": "en",
+  "regions": [
+    "US"
+  ],
+  "updated": "2026-12-21",
+  "training": false,
+  "terms": "https://avatarwhosigns.com/build/sign-names/#terms",
+  "names": [
+    {"id": "anthony", "name": "Anthony", "spelling": "ANTHONY", "kind": "person", "self": true, "form": "initialized", "letters": "A", "description": "The letter A, tapped twice on the chest.", "contexts": ["home", "family", "school", "friends", "work", "community", "public"], "defaultFor": ["home", "family", "school", "work", "community", "public"], "preferred": true, "share": "public"},
+    {"id": "mowl", "name": "Mowl", "spelling": "MOWL", "kind": "person", "self": true, "form": "spelled", "origin": "community", "givenBy": "My close friends", "circle": "My close friends", "circleOnly": true, "selfUse": false, "contexts": ["friends"], "share": "community"}
+  ]
+}

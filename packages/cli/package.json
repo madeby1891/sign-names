@@ -1,0 +1,15 @@
+{
+  "name": "@sign-names/cli",
+  "version": "0.4.0",
+  "description": "The sign-names command: validate, choose, export, keygen, sign, verify. Sign Names: an open standard, by Anthony Mowl.",
+  "license": "Apache-2.0",
+  "author": "Anthony Mowl",
+  "homepage": "https://avatarwhosigns.com/build/sign-names/",
+  "repository": { "type": "git", "url": "https://github.com/madeby1891/sign-names.git", "directory": "packages/cli" },
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "bin": { "sign-names": "./dist/main.js" },
+  "exports": { ".": { "source": "./src/run.ts", "types": "./dist/run.d.ts", "default": "./dist/run.js" } },
+  "dependencies": { "@sign-names/core": "0.4.0" },
+  "files": ["dist", "src"]
+}

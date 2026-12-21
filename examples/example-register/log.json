@@ -1,0 +1,16 @@
+{
+  "standard": "https://avatarwhosigns.com/build/sign-names/",
+  "version": "0.3",
+  "file": "log",
+  "register": "https://riverbend-deaf-club.example/sign-names/",
+  "changes": [
+    {"on": "2026-12-02", "entry": "listing-0042", "action": "listed", "by": "self"},
+    {"on": "2026-12-18", "entry": "listing-0042", "action": "withdrawn", "by": "self"},
+    {"on": "2026-12-21", "entry": "riverbend-school", "action": "listed", "by": "organization", "sha256": "14780d5ed30ea0e6b71460e9dc2acd355cc10c51d96047f742dd0cb20915a3e5"},
+    {"on": "2026-12-21", "entry": "elda-farrow", "action": "listed", "by": "organization"},
+    {"on": "2026-12-21", "entry": "elda-farrow", "action": "account-added", "by": "community"},
+    {"on": "2026-12-21", "entry": "elda-farrow", "action": "disputed", "by": "operator", "sha256": "3365c7cb7f061e1f2bb1fe47bb191fcf4d90d737e8adf0f06a5bd777a1991cbd"},
+    {"on": "2026-12-21", "entry": "anthony-mowl", "action": "listed", "by": "self", "sha256": "154d5d1ac89f918d962adcd968e31a9706ae81967b1cad3ce1f288c9f9d2f831"},
+    {"on": "2026-12-21", "entry": "walt-disney-world", "action": "listed", "by": "community", "sha256": "6396281dff9320725266c3e17bcc86c758d6b6435ad5bbcc494ff3edb7f26544"}
+  ]
+}

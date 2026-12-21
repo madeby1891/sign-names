@@ -1,0 +1,36 @@
+{
+  "standard": "https://avatarwhosigns.com/build/sign-names/",
+  "version": "0.3",
+  "profile": "entry",
+  "x-note": "An example of a place name's history. The register is made up. The account is Anthony Mowl's, as he gave it. It is not an official sign and Disney has not endorsed it.",
+  "id": "https://riverbend-deaf-club.example/sign-names/entries/walt-disney-world.json",
+  "owner": {
+    "name": "Riverbend Deaf Club history group",
+    "url": "https://riverbend-deaf-club.example/"
+  },
+  "subject": {
+    "name": "Walt Disney World",
+    "aliases": ["WDW"],
+    "kind": "place",
+    "about": "A theme park resort in Florida."
+  },
+  "listing": {
+    "register": "https://riverbend-deaf-club.example/sign-names/",
+    "entry": "walt-disney-world",
+    "by": "community",
+    "basis": "notPersonal",
+    "verification": "unverified",
+    "listed": "2026-12-21"
+  },
+  "language": "ase",
+  "writtenLanguage": "en",
+  "regions": [
+    "US"
+  ],
+  "updated": "2026-12-21",
+  "training": false,
+  "terms": "https://avatarwhosigns.com/build/sign-names/#terms",
+  "names": [
+    {"id": "wdw-d-cheek", "name": "Walt Disney World", "aliases": ["WDW"], "kind": "place", "form": "initialized", "letters": "D", "description": "The letter D on the cheek, where Walt Disney's dimples were. It comes from Walt Disney's own sign name. Many people now sign it MICKEY WORLD, with the sign for Mickey's ears. That is a later drift, not the original sign. Disneyland is a different sign: Mickey's ears.", "origin": "community", "region": "US", "contexts": ["public"], "share": "public", "attestations": [{"by": "Anthony Mowl", "role": "community", "how": "account", "on": "2026-12", "note": "Walt Disney's sign name was well known in his lifetime. It survives only in accounts passed on in the Deaf community."}]}
+  ]
+}

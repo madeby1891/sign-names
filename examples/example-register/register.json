@@ -1,0 +1,40 @@
+{
+  "standard": "https://avatarwhosigns.com/build/sign-names/",
+  "version": "0.3",
+  "file": "register",
+  "x-note": "An example of the layout. Riverbend Deaf Club is made up, and nothing is published at this address.",
+  "id": "https://riverbend-deaf-club.example/sign-names/",
+  "name": "Riverbend sign names register",
+  "operator": {
+    "name": "Riverbend Deaf Club",
+    "url": "https://riverbend-deaf-club.example/",
+    "place": "Riverbend, Maryland"
+  },
+  "governance": {
+    "deafLed": true,
+    "statement": "A history group of seven club members decides what is listed. Six are Deaf signers of ASL from this region. One is a hearing archivist with no vote on takedowns. Members are chosen at the club's yearly meeting.",
+    "url": "https://riverbend-deaf-club.example/sign-names/about/"
+  },
+  "languages": [
+    "ase"
+  ],
+  "regions": [
+    "US-MD"
+  ],
+  "contact": "signnames@riverbend-deaf-club.example",
+  "requests": "https://riverbend-deaf-club.example/sign-names/requests/",
+  "verification": "self: the person signed their own name to two group members, in person or on a video call, and confirmed the entry. steward: the family showed they speak for the person. attested: at least one named or described first-hand account. documented: a published source the group has seen.",
+  "promises": {
+    "noSale": true,
+    "noAds": true,
+    "openExport": true,
+    "mirrorsAllowed": true
+  },
+  "training": false,
+  "terms": "https://avatarwhosigns.com/build/sign-names/#terms",
+  "preservation": {
+    "statement": "Every file is plain JSON. A full copy goes to the state library's digital archive each January. If the club closes, the register passes to the state association of the Deaf.",
+    "successor": "The state association of the Deaf"
+  },
+  "updated": "2026-12-21"
+}

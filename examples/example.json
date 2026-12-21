@@ -1,0 +1,21 @@
+{
+  "standard": "https://avatarwhosigns.com/build/sign-names/",
+  "version": "0.3",
+  "profile": "personal",
+  "owner": {
+    "name": "Anthony Mowl"
+  },
+  "language": "ase",
+  "writtenLanguage": "en",
+  "regions": [
+    "US"
+  ],
+  "updated": "2026-12-21",
+  "training": false,
+  "terms": "https://avatarwhosigns.com/build/sign-names/#terms",
+  "names": [
+    {"id": "anthony", "name": "Anthony", "kind": "person", "self": true, "form": "initialized", "letters": "A", "description": "The letter A, tapped twice on the chest.", "preferred": true, "share": "public"},
+    {"id": "macys", "name": "Macy's", "spelling": "MACYS", "kind": "organization", "form": "spelled", "share": "public"},
+    {"id": "mars", "name": "Mars", "kind": "place", "form": "other", "origin": "self", "description": "My own sign, given in Space Is Silent.", "share": "private"}
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "standard": "https://avatarwhosigns.com/build/sign-names/",
+  "version": "0.3",
+  "profile": "entry",
+  "x-note": "Riverbend School for the Deaf is made up.",
+  "id": "https://riverbend-deaf-club.example/sign-names/entries/riverbend-school.json",
+  "owner": {
+    "name": "Riverbend Deaf Club history group",
+    "url": "https://riverbend-deaf-club.example/"
+  },
+  "subject": {
+    "name": "Riverbend School for the Deaf",
+    "kind": "organization",
+    "about": "A school for deaf children, opened in 1889."
+  },
+  "listing": {
+    "register": "https://riverbend-deaf-club.example/sign-names/",
+    "entry": "riverbend-school",
+    "by": "organization",
+    "basis": "notPersonal",
+    "verification": "attested",
+    "listed": "2026-12-21"
+  },
+  "language": "ase",
+  "writtenLanguage": "en",
+  "regions": [
+    "US-MD"
+  ],
+  "updated": "2026-12-21",
+  "training": false,
+  "terms": "https://avatarwhosigns.com/build/sign-names/#terms",
+  "names": [
+    {"id": "riverbend-school", "name": "Riverbend School for the Deaf", "aliases": ["Riverbend School", "RSD"], "kind": "organization", "form": "initialized", "letters": "R", "description": "The letter R, moved in a wave, then the sign SCHOOL.", "origin": "community", "from": "1889", "region": "US-MD", "contexts": ["public"], "share": "public", "attestations": [{"by": "Riverbend Deaf Club history group", "role": "organization", "how": "first-hand", "on": "2026-12"}]}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "standard": "https://avatarwhosigns.com/build/sign-names/",
+  "version": "0.3",
+  "file": "index",
+  "register": "https://riverbend-deaf-club.example/sign-names/",
+  "updated": "2026-12-21",
+  "entries": [
+    {"entry": "anthony-mowl", "state": "listed", "updated": "2026-12-21", "path": "entries/anthony-mowl.json", "name": "Anthony Mowl", "kind": "person", "languages": ["ase"], "basis": "consent", "sha256": "154d5d1ac89f918d962adcd968e31a9706ae81967b1cad3ce1f288c9f9d2f831"},
+    {"entry": "elda-farrow", "state": "listed", "updated": "2026-12-21", "path": "entries/elda-farrow.json", "name": "Elda Farrow", "kind": "person", "languages": ["ase"], "basis": "historical", "sha256": "3365c7cb7f061e1f2bb1fe47bb191fcf4d90d737e8adf0f06a5bd777a1991cbd"},
+    {"entry": "riverbend-school", "state": "listed", "updated": "2026-12-21", "path": "entries/riverbend-school.json", "name": "Riverbend School for the Deaf", "kind": "organization", "languages": ["ase"], "basis": "notPersonal", "sha256": "14780d5ed30ea0e6b71460e9dc2acd355cc10c51d96047f742dd0cb20915a3e5"},
+    {"entry": "walt-disney-world", "state": "listed", "updated": "2026-12-21", "path": "entries/walt-disney-world.json", "name": "Walt Disney World", "kind": "place", "languages": ["ase"], "basis": "notPersonal", "sha256": "6396281dff9320725266c3e17bcc86c758d6b6435ad5bbcc494ff3edb7f26544"},
+    {"entry": "listing-0042", "state": "withdrawn", "updated": "2026-12-18"}
+  ]
+}

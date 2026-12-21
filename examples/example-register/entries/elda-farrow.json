@@ -1,0 +1,39 @@
+{
+  "standard": "https://avatarwhosigns.com/build/sign-names/",
+  "version": "0.3",
+  "profile": "entry",
+  "x-note": "Elda Farrow, Riverbend School for the Deaf, the people who give accounts here and the yearbook are all made up.",
+  "id": "https://riverbend-deaf-club.example/sign-names/entries/elda-farrow.json",
+  "owner": {
+    "name": "Riverbend Deaf Club history group",
+    "url": "https://riverbend-deaf-club.example/"
+  },
+  "subject": {
+    "name": "Elda Farrow",
+    "kind": "person",
+    "about": "The first Deaf teacher at Riverbend School for the Deaf.",
+    "born": "1871",
+    "died": "1949"
+  },
+  "listing": {
+    "register": "https://riverbend-deaf-club.example/sign-names/",
+    "entry": "elda-farrow",
+    "by": "organization",
+    "basis": "historical",
+    "verification": "attested",
+    "listed": "2026-12-21",
+    "disputed": true
+  },
+  "language": "ase",
+  "writtenLanguage": "en",
+  "regions": [
+    "US-MD"
+  ],
+  "updated": "2026-12-21",
+  "training": false,
+  "terms": "https://avatarwhosigns.com/build/sign-names/#terms",
+  "names": [
+    {"id": "farrow-collar", "name": "Elda Farrow", "aliases": ["Miss Farrow"], "kind": "person", "historical": true, "form": "descriptive", "description": "A bent hand drawn across the base of the neck, for the high collar she wore.", "origin": "community", "givenBy": "Her pupils", "givenAt": "Riverbend School for the Deaf", "from": "1896", "until": "1949", "region": "US-MD", "contexts": ["public"], "share": "public", "attestations": [{"by": "Ines Calloway", "role": "student", "how": "account", "on": "2026-11", "where": "Riverbend Deaf Club", "toldBy": "Her mother, a pupil of Miss Farrow from 1921 to 1930", "note": "Her mother signed it this way all her life.", "source": 1}, {"by": "Riverbend School for the Deaf", "role": "organization", "how": "published", "on": "1931", "source": 2}], "sources": [{"type": "interview", "citation": "Ines Calloway, interviewed in ASL by the Riverbend Deaf Club history group, November 2026. Video kept by the club.", "date": "2026-11", "heldAt": "Riverbend Deaf Club", "consent": true}, {"type": "publication", "citation": "The Riverbend Record, yearbook of Riverbend School for the Deaf, 1931, page 14: a drawing of the pupils' sign for Miss Farrow.", "date": "1931", "heldAt": "Riverbend School for the Deaf library"}]},
+    {"id": "farrow-f", "name": "Elda Farrow", "aliases": ["Miss Farrow"], "kind": "person", "historical": true, "form": "initialized", "letters": "F", "description": "The letter F, tapped twice on the chin.", "origin": "community", "givenBy": "Not known", "region": "US-MD", "contexts": ["public"], "share": "public", "attestations": [{"by": "A former pupil who asked not to be named", "role": "student", "how": "first-hand", "on": "2026-10", "where": "Riverbend Deaf Club", "note": "Remembers the older girls using this sign in the 1940s.", "source": 1}], "sources": [{"type": "interview", "citation": "A former pupil, interviewed in ASL by the Riverbend Deaf Club history group, October 2026. Notes kept by the club.", "date": "2026-10", "heldAt": "Riverbend Deaf Club", "consent": true}]}
+  ]
+}
