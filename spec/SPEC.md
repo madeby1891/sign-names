@@ -129,7 +129,7 @@ Mara Quill is a made-up person. Her Deaf club gave her the sign name she uses no
 ]
 ```
 
-The whole file: [example-family.json](https://avatarwhosigns.com/build/sign-names/example-family.json). A made-up regional list with two signs for one store: [example-regional.json](https://avatarwhosigns.com/build/sign-names/example-regional.json). Both files say version 0.2, and both are still good files under 0.3.
+The whole file: [example-family.json](https://avatarwhosigns.com/build/sign-names/example-family.json). A made-up regional list with two signs for one store: [example-regional.json](https://avatarwhosigns.com/build/sign-names/example-regional.json). Both files say version 0.2, and both are still good files under 0.4.
 
 ### <a id="contexts-example"></a>One person, several sign names
 
